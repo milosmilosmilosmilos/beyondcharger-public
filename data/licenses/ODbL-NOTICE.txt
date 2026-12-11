@@ -1,0 +1,20 @@
+Contains information from OpenStreetMap, made available under the Open Database
+License (ODbL) 1.0. Copyright OpenStreetMap contributors.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+OKOLO changes: classified source tags, selected amenities near the supplied
+charging catalog, added spatial links and mapped shopping-centre memberships.
+The OpenStreetMap-derived database and spatial modifications are available
+under ODbL 1.0. The complete machine-readable amenity database is supplied in
+assets/amenities.json inside the APK and as amenities.json.gz with each data
+release. Recipients retain the rights granted by the applicable data licenses.
+
+Overture Places content retains the license attached to each original source
+record (CDLA-Permissive-2.0, Apache-2.0, or CC0-1.0). See the bundled license
+texts, Foursquare notice, per-record origin and Overture attribution page:
+https://docs.overturemaps.org/attribution/
+
+The charging catalog is a separately supplied source snapshot. This notice does
+not assert redistribution rights to third-party charging registries or brands.
+The Android application's source code has a separate copyright status.

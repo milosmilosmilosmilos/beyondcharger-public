@@ -1,0 +1,105 @@
+{
+  "dataVersion": "2026-12-08T15:26:06Z",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/2026-12-08T15-26-06Z/amenities-coverage.json",
+      "bytes": 161504,
+      "sha256": "b3652e2e4db1be7514c09ce9ecac41f3ef930d7b3111f13c4937bd78a9aa243a"
+    },
+    {
+      "path": "data/2026-12-08T15-26-06Z/amenities-manifest.json",
+      "bytes": 1304,
+      "sha256": "f1117708867652730bc56d9d8676a0b9174aa201a2e38feb246fc76587a4cf5e"
+    },
+    {
+      "path": "data/2026-12-08T15-26-06Z/amenities-sources.json",
+      "bytes": 332057,
+      "sha256": "335915806a36fcfa782a909ecdc845425464f12e8a5c5cc32bcd43ffe98cb5f6"
+    },
+    {
+      "path": "data/2026-12-08T15-26-06Z/amenities.json.gz",
+      "bytes": 1656201,
+      "sha256": "569db686b7d6ad222348eaf1550e1944d43901af7551e03c74243c8f5910073f"
+    },
+    {
+      "path": "data/2026-12-08T15-26-06Z/SHA256SUMS.txt",
+      "bytes": 357,
+      "sha256": "d9e7d57eef4002d8a443d08d35a76e34486e5aecddf8c35f0c690d740931afaa"
+    },
+    {
+      "path": "data/index.html",
+      "bytes": 3690,
+      "sha256": "9e6bd189fb2de07aff02503322a3977786e4f669720ff0d08b68f41bea410cd4"
+    },
+    {
+      "path": "data/licenses/Apache-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "data/licenses/CDLA-Permissive-2.0.txt",
+      "bytes": 2354,
+      "sha256": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868"
+    },
+    {
+      "path": "data/licenses/Foursquare-NOTICE.txt",
+      "bytes": 2898,
+      "sha256": "5f5b903eef34e384aa17f2ac72deb7cdabb3f54f89be7bea52f78f5d0e42afe3"
+    },
+    {
+      "path": "data/licenses/ODbL-1.0.txt",
+      "bytes": 25278,
+      "sha256": "607680718977f6f6c9607972afd98f208573f19251315ed1362a8589b51beaf5"
+    },
+    {
+      "path": "data/licenses/ODbL-NOTICE.txt",
+      "bytes": 1194,
+      "sha256": "50423ee52b37d31e9786964ef307c2f42ea3f1e14752e4fed5d1b6b8cf50f6c0"
+    },
+    {
+      "path": "icon.png",
+      "bytes": 7101,
+      "sha256": "a84a8188582e360e28ebd56823b20e7f82bf75ab8221f9c7359373097b8716f5"
+    },
+    {
+      "path": "index.html",
+      "bytes": 10579,
+      "sha256": "ccf397c8050e1b229cf0738d08a9ab92b323fa2f5c052ada9fa6b453c73d3377"
+    },
+    {
+      "path": "logo.svg",
+      "bytes": 17319,
+      "sha256": "b84e5d064da6afc895a6a38d100899fe2396b2a2d05865d4ba020792c10896ec"
+    },
+    {
+      "path": "manrope.ttf",
+      "bytes": 97524,
+      "sha256": "140680b60ee13ba43314f0fd7354a7416169d17921b454da310d7c83c8a67413"
+    },
+    {
+      "path": "OFL.txt",
+      "bytes": 4387,
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 549,
+      "sha256": "4ebd0d857a55324ce4ae79b54016aec5fde136cf11610fb98cbc4afe80cf9158"
+    },
+    {
+      "path": "style.css",
+      "bytes": 1745,
+      "sha256": "180de973ad0f17caa8a4f1d33c53669a1c81097d6fc6ca1d0e8faaceef4564aa"
+    }
+  ]
+}

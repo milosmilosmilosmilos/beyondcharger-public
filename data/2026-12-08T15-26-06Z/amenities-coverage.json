@@ -1,0 +1,5168 @@
+{
+  "generatedAt": "2026-12-08T15:26:06Z",
+  "coverage": {
+    "catalogSites": 1125,
+    "searchedSites": 1125,
+    "sitesWithRecords": 1076,
+    "sitesWithoutRecords": 49,
+    "categories": [
+      "coffee",
+      "food",
+      "gym",
+      "hotel",
+      "playground",
+      "shopping",
+      "wc"
+    ],
+    "meaning": "Prehľadané úspešné snímky zdrojov pre všetky lokality registra; chýbajúci záznam nie je dôkaz neprítomnosti služby.",
+    "sitesByCategory": {
+      "150": {
+        "coffee": 415,
+        "food": 661,
+        "gym": 165,
+        "hotel": 152,
+        "playground": 360,
+        "shopping": 876,
+        "wc": 291
+      },
+      "300": {
+        "coffee": 645,
+        "food": 869,
+        "gym": 384,
+        "hotel": 319,
+        "playground": 645,
+        "shopping": 971,
+        "wc": 466
+      }
+    },
+    "mallsNearChargers": 269,
+    "mallsWithFootprints": 200,
+    "mallGeometryReview": 69,
+    "inheritedRecords": 4628,
+    "ambiguousMemberships": 18
+  },
+  "malls": [
+    {
+      "id": "osm:relation/10416020",
+      "name": "OC Družba",
+      "lat": 49.006652,
+      "lon": 21.2229335,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/relation/10416020",
+      "website": "",
+      "nearbySites": [
+        "shell recharge|prešov|prešov volgogradská|volgogradská 4779/7"
+      ],
+      "mappedCategories": [
+        "food",
+        "gym",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:relation/13947143",
+      "name": "OC Dubeň",
+      "lat": 49.2111972,
+      "lon": 18.7529065,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/relation/13947143",
+      "website": "https://www.ocduben.sk/",
+      "nearbySites": [
+        "greenway slovensko|žilina|oc dubeň žilina|vysokoškolákov 8069/52"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:relation/1630945",
+      "name": "Central",
+      "lat": 49.0859756,
+      "lon": 19.61185965,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/relation/1630945",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|liptovský mikuláš|oc central liptovský mikuláš|námestie mieru 1"
+      ],
+      "mappedCategories": [
+        "food",
+        "gym",
+        "hotel",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:relation/19457820",
+      "name": "OC Danubia",
+      "lat": 48.107547600000004,
+      "lon": 17.093944399999998,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/relation/19457820",
+      "website": "https://oc-danubia.sk/",
+      "nearbySites": [
+        "greenway slovensko|bratislava|tesco bratislava – petržalka|panónska cesta 25",
+        "zse drive|bratislava|zse ba mcdonald's petržalka|panónska cesta 3496"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:relation/19539443",
+      "name": "OC LipaPark",
+      "lat": 48.6760189,
+      "lon": 20.1268587,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/relation/19539443",
+      "website": "https://www.lipapark.sk/prevadzka-revuca/",
+      "nearbySites": [
+        "greenway slovensko|revúca|tesco revúca mdc|milana rastislava štefánika 1394/10"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:relation/20953710",
+      "name": "OC Klokan",
+      "lat": 48.2300927,
+      "lon": 17.26835865,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/relation/20953710",
+      "website": "https://oc-klokan.sk/chorvatsky-grob-i/",
+      "nearbySites": [
+        "zse drive|chorvátsky grob|zse sc oc klokan chorvátsky grob|obchodná 4849"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:relation/215603",
+      "name": "OD Slimák",
+      "lat": 48.1700345,
+      "lon": 17.12931725,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/relation/215603",
+      "website": "",
+      "nearbySites": [
+        "agevolt|bratislava|bratislava - oc jarošova|jarošova 1 83103",
+        "omv emotion|bratislava|omv emotion billa račianska 40 bratislava|račianska 40"
+      ],
+      "mappedCategories": [
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:relation/2399330",
+      "name": "Kocka",
+      "lat": 48.153333950000004,
+      "lon": 17.17101945,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/relation/2399330",
+      "website": "",
+      "nearbySites": [
+        "lidl|bratislava|lidl bratislava gagarinova|gagarinova 16657/5a"
+      ],
+      "mappedCategories": [
+        "food",
+        "gym",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:relation/4778411",
+      "name": "Galleria Eurovea",
+      "lat": 48.14015305,
+      "lon": 17.12348435,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/relation/4778411",
+      "website": "https://www.eurovea.sk/",
+      "nearbySites": [
+        "zse drive|bratislava|zse ba oc eurovea -2pp|pribinova 8",
+        "zse drive|bratislava|zse ba oc eurovea [-3 floor row 65]|pribinova 8",
+        "zse drive|bratislava|zse ba oc eurovea [-3 floor, row 65] |pribinova 8",
+        "zse drive|bratislava|zse ba oc eurovea [-3 floor, row 66] |pribinova 8"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:relation/5322132",
+      "name": "OD Bratislava",
+      "lat": 48.1453379,
+      "lon": 17.11435235,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/relation/5322132",
+      "website": "https://www.odbratislava.sk/",
+      "nearbySites": [
+        "zse drive|bratislava|zse ba dunajska|dunajská 2"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:relation/8504516",
+      "name": "Bory Mall",
+      "lat": 48.2057437,
+      "lon": 17.0337531,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/relation/8504516",
+      "website": "https://www.borymall.sk/",
+      "nearbySites": [
+        "greenway slovensko|bratislava|bory mall bratislava|lamač 6780",
+        "zse drive|bratislava|zse ba bory mall výjazd|lamač 6780",
+        "zse drive|bratislava|zse ba bory mall|lamač 6780",
+        "zse drive|bratislava|zse drivex ba oc bory mall|lamačská brána 6780"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/101925187",
+      "name": "Nákupné centrum",
+      "lat": 48.87501905,
+      "lon": 18.025663700000003,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/101925187",
+      "website": "",
+      "nearbySites": [
+        "zse drive|trencin|zse tn kaufland trencin elektricna|električná 2314"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/102599733",
+      "name": "OC Laugaricio",
+      "lat": 48.8638378,
+      "lon": 18.024261850000002,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/102599733",
+      "website": "http://www.oclaugaricio.sk/",
+      "nearbySites": [
+        "ejoin go|trenčín|ejoin oc laugaricio trenčín|belá 7271",
+        "martel sminn, s. r. o.|trenčín|sminn · trenčín|trenčín, trenčiansky kraj",
+        "tesla supercharger|trencin|trencin, slovakia|7271 belá",
+        "zse drive|trenčín|zse tn mcdonald's laugaricio|belá 1967/17"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/102600538",
+      "name": "Stop Shop",
+      "lat": 48.866038200000006,
+      "lon": 18.020572549999997,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/102600538",
+      "website": "https://stop-shop.com/sk/slovensko/trencin",
+      "nearbySites": [
+        "greenway slovensko|trenčín|tesco trenčín|belá 6469",
+        "martel sminn, s. r. o.|trenčín|sminn · trenčín|trenčín, trenčiansky kraj",
+        "tesla supercharger|trencin|trencin, slovakia|7271 belá",
+        "zse drive|trenčín|zse tn mcdonald's laugaricio|belá 1967/17"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/1031511543",
+      "name": "Shopping Palace",
+      "lat": 48.185642900000005,
+      "lon": 17.17884765,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1031511543",
+      "website": "https://www.shoppingpalace.sk/",
+      "nearbySites": [
+        "greenway slovensko|bratislava|tesco bratislava zlaté piesky|cesta na senec 2",
+        "zse drive|bratislava|zse ba shopping palace zlaté piesky|cesta na senec 2"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/1103916971",
+      "name": "Nákupné centrum",
+      "lat": 48.6967782,
+      "lon": 21.24803335,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1103916971",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|košice|ejoin oc cassovia košice|pri prachárni 4",
+        "shell recharge|košice|cassovia košice|pri prachárni 4"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/1124490918",
+      "name": "OC Galéria Petržalka",
+      "lat": 48.10827635,
+      "lon": 17.09712085,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1124490918",
+      "website": "https://petrzalka.ocgaleria.sk/",
+      "nearbySites": [
+        "greenway slovensko|bratislava|tesco bratislava – petržalka|panónska cesta 25",
+        "zse drive|bratislava|zse ba mcdonald's petržalka|panónska cesta 3496"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/115881543",
+      "name": "Sandokan",
+      "lat": 48.30429675,
+      "lon": 18.06328705,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/115881543",
+      "website": "",
+      "nearbySites": [
+        "zse drive|nitra|zse nr poliklinika klokočina|pavla straussa 1"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/115881550",
+      "name": "Family Center",
+      "lat": 48.3017413,
+      "lon": 18.064149399999998,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/115881550",
+      "website": "",
+      "nearbySites": [
+        "lidl|nitra|lidl nitra, dolnočermánska|dolnočermánska 740/111",
+        "zse drive|nitra|zse nr poliklinika klokočina|pavla straussa 1"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/117942382",
+      "name": "STOP SHOP",
+      "lat": 48.2130713,
+      "lon": 17.162976649999997,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/117942382",
+      "website": "https://stop-shop.com/sk/slovensko/bratislava-raca",
+      "nearbySites": [
+        "lidl|bratislava|lidl bratislava, púchovská|púchovská 14a",
+        "zse drive|bratislava|zse ba kaufland bratislava puchovska|púchovská 6849/8"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/118622596",
+      "name": "OC Bardejov",
+      "lat": 49.301311,
+      "lon": 21.28370255,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/118622596",
+      "website": "",
+      "nearbySites": [
+        "lidl|bardejov|lidl bardejov, pod vinbargom|pod vinbargom 3696",
+        "zse drive|bardejov|zse bj kaufland bardejov|ľudovíta štúra 1339"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/118623713",
+      "name": "Across",
+      "lat": 49.303526250000004,
+      "lon": 21.28501345,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/118623713",
+      "website": "",
+      "nearbySites": [
+        "zse drive|bardejov|zse bj kaufland bardejov|ľudovíta štúra 1339"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/1189550236",
+      "name": "OC Brestovka",
+      "lat": 48.1826035,
+      "lon": 17.04030385,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1189550236",
+      "website": "",
+      "nearbySites": [
+        "zse drive|bratislava|zse ba rezident bagarova ac cl ns|bagarova 1186/24"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/1229551740",
+      "name": "OC Tehelko",
+      "lat": 48.1639615,
+      "lon": 17.1372335,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1229551740",
+      "website": "https://www.tehelko.sk/",
+      "nearbySites": [
+        "greenway slovensko|bratislava|národný futbalový štadión bratislava|bajkalská 2b"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/123269482",
+      "name": "Aupark",
+      "lat": 48.71783335,
+      "lon": 21.26303995,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/123269482",
+      "website": "https://www.auparkkosice.sk/",
+      "nearbySites": [
+        "greenway slovensko|košice|aupark košice|námestie osloboditeľov 1",
+        "zse drive|košice|zse ke mcdonald's centrum|protifašistických bojovníkov 3012/6"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "hotel",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/125514262",
+      "name": "Nákupné centrum",
+      "lat": 48.2133897,
+      "lon": 17.1572347,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/125514262",
+      "website": "",
+      "nearbySites": [
+        "zse drive|bratislava - rača (drevona rača)|zse ba rezident drevona|výhonská 1",
+        "zse drive|bratislava|zse ba drevona|výhonská 1",
+        "zse drive|bratislava|zse ba rezident drevona|výhonská 1"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/1275499867",
+      "name": "Klokan",
+      "lat": 49.22161875,
+      "lon": 18.56729755,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1275499867",
+      "website": "https://oc-klokan.sk/bytca/",
+      "nearbySites": [
+        "zse drive|bytča|zse by oc klokan bytča|hlavná 2025"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/129843624",
+      "name": "S1 center",
+      "lat": 49.0448945,
+      "lon": 20.29175625,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/129843624",
+      "website": "",
+      "nearbySites": [
+        "zse drive|poprad|zse pp kaufland moyzesova|moyzesova 4067/3"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/1321463840",
+      "name": "Nákupné centrum",
+      "lat": 48.17978935,
+      "lon": 17.044269399999997,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1321463840",
+      "website": "",
+      "nearbySites": [
+        "zse drive|bratislava|zse ba rezident bagarova ac cl ns|bagarova 1186/24"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/139522351",
+      "name": "OD Kocka",
+      "lat": 49.21036585,
+      "lon": 19.289027949999998,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/139522351",
+      "website": "",
+      "nearbySites": [
+        "seak, s. r. o.|dolný kubín|pema vo|radlinského"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/139532451",
+      "name": "Campo di Martin",
+      "lat": 49.08870315,
+      "lon": 18.9309754,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/139532451",
+      "website": "https://campodimartin.sk/",
+      "nearbySites": [
+        "lidl|martin|lidl martin dúbravca|dúbravca 12101/3b",
+        "zse drive|martin|zse mt kaufland košúty|dúbravca 10643/3a",
+        "zse drive|martin|zse mt mcdonald's|jilemnického 10810"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/1396041007",
+      "name": "OC Point",
+      "lat": 49.09149635,
+      "lon": 19.59534265,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1396041007",
+      "website": "",
+      "nearbySites": [
+        "lidl|liptovský mikuláš|lidl liptovský mikuláš, revolučná|revolučná 10"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/1454671255",
+      "name": "OC Point",
+      "lat": 48.5719127,
+      "lon": 19.9552518,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1454671255",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|hnúšťa|tesco hnúšťa|hlavná 999",
+        "lidl|hnúšťa|lidl hnúšťa hlavná|hlavná 41"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/1471873409",
+      "name": "Nákupné centrum",
+      "lat": 48.68646405,
+      "lon": 17.36597755,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1471873409",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|senica|rp senica|obchodná 7",
+        "greenway slovensko|senica|tesco senica mdc|sotinská 1586/35",
+        "zse drive|senica|zse se kaufland senica|obchodná ulica 3",
+        "zse drive|senica|zse se oc klokan senica|obchodná 3691/1"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "osm:way/1490473170",
+      "name": "Obchodné Centrum Castimonia",
+      "lat": 47.98523145,
+      "lon": 18.17960255,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1490473170",
+      "website": "",
+      "nearbySites": [
+        "zse drive|nové zámky|zse nz kaufland nové zámky|športová 8383/1"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/1505111974",
+      "name": "Retail Šindolka",
+      "lat": 48.333986100000004,
+      "lon": 18.0802861,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1505111974",
+      "website": "",
+      "nearbySites": [
+        "zse drive|nitra|zse nr nitra šindolka|prvosienková"
+      ],
+      "mappedCategories": [
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/152114999",
+      "name": "OC Kocka",
+      "lat": 48.86326375,
+      "lon": 18.859247,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/152114999",
+      "website": "https://ockocka.sk/portfolio-item/oc-kocka-turcianske-teplice/",
+      "nearbySites": [
+        "ejoin go|turčianske teplice|msú turčianske teplice|partizánska",
+        "greenway slovensko|turčianske teplice|tesco turčianske teplice|snp 203/2027"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/152681208",
+      "name": "Supernova Max",
+      "lat": 49.04975625,
+      "lon": 20.2909315,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/152681208",
+      "website": "https://www.supernova-poprad.sk/",
+      "nearbySites": [
+        "greenway slovensko|poprad|max poprad|dlhé hony 1",
+        "lidl|poprad|lidl poprad moyzesova|moyzesova 2",
+        "phillip a.s.|poprad|ad mr. box|dlhé hony 0 058 01",
+        "phillip a.s.|poprad|poprad dlhé hony|dlhé hony 5734/15 058 01"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/155963396",
+      "name": "Mirage",
+      "lat": 49.224953850000006,
+      "lon": 18.740427099999998,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/155963396",
+      "website": "https://www.mirageshopping.sk",
+      "nearbySites": [
+        "ejoin go|žilina|ejoin oc mirage žilina|námestie andreja hlinku 7b"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/155988700",
+      "name": "Shopland Žilina",
+      "lat": 49.2218643,
+      "lon": 18.7589755,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/155988700",
+      "website": "https://shop-land.eu/zilina",
+      "nearbySites": [
+        "ejoin go|žilina|ejoin lipa park žilina|košická 8843/3g",
+        "greenway slovensko|žilina|tesco hm žilina|košická 3"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/156002203",
+      "name": "Aupark Žilina",
+      "lat": 49.2204802,
+      "lon": 18.74051075,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/156002203",
+      "website": "https://www.auparkzilina.sk",
+      "nearbySites": [
+        "greenway slovensko|žilina|aupark žilina|veľká okružná 59"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/156072611",
+      "name": "OC IDEA",
+      "lat": 49.2032013,
+      "lon": 18.7281075,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/156072611",
+      "website": "",
+      "nearbySites": [
+        "asta a.s.|žilina|oc idea žilina|kamenná cesta 3 010 01"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/1572284851",
+      "name": "OC Point",
+      "lat": 48.54196755,
+      "lon": 19.40272685,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1572284851",
+      "website": "https://ocpoint.sk/prevadzka/oc-point-detva/",
+      "nearbySites": [
+        "ejoin go|detva|ejoin lipa park detva|štúrova 3428/92",
+        "greenway slovensko|detva|tesco detva ac|štúrova 3216",
+        "zse drive|detva|zse dt lipa park detva|štúrova 3428/92"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/158925424",
+      "name": "M Park",
+      "lat": 49.115747150000004,
+      "lon": 18.4450066,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/158925424",
+      "website": "https://www.mpark.sk/",
+      "nearbySites": [
+        "mesto považská bystrica|považská bystrica|považská bystrica - msu|centrum 2 01701"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/158925550",
+      "name": "Prior",
+      "lat": 49.11589205,
+      "lon": 18.445997,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/158925550",
+      "website": "",
+      "nearbySites": [
+        "mesto považská bystrica|považská bystrica|považská bystrica - msu|centrum 2 01701"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/158925588",
+      "name": "Dom služieb",
+      "lat": 49.117306150000005,
+      "lon": 18.44603075,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/158925588",
+      "website": "",
+      "nearbySites": [
+        "mesto považská bystrica|považská bystrica|považská bystrica - msu|centrum 2 01701",
+        "mesto považská bystrica|považská bystrica|považská bystrica - sídlisko stred|stred 52 01701"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/158925613",
+      "name": "Tri Veže",
+      "lat": 49.115203199999996,
+      "lon": 18.44758525,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/158925613",
+      "website": "",
+      "nearbySites": [
+        "mesto považská bystrica|považská bystrica|považská bystrica - msu|centrum 2 01701"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/158926008",
+      "name": "OC Banco",
+      "lat": 49.11523925,
+      "lon": 18.4464318,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/158926008",
+      "website": "",
+      "nearbySites": [
+        "mesto považská bystrica|považská bystrica|považská bystrica - msu|centrum 2 01701"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/159168709",
+      "name": "OC Family Center",
+      "lat": 49.10202975,
+      "lon": 18.4594644,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/159168709",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|považská bystrica|tesco považská bystrica ac|snp 1911/429",
+        "lidl|považská bystrica|lidl považská bystrica slovenských partizánov|slovenských partizánov 5077/76"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/163550043",
+      "name": "Aquario",
+      "lat": 47.7989252,
+      "lon": 18.71564875,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/163550043",
+      "website": "http://www.aquariosturovo.sk",
+      "nearbySites": [
+        "zse drive|štúrovo|zse nz aquario štúrovo|hlavná 71"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/164637973",
+      "name": "Supernova Max",
+      "lat": 48.369635099999996,
+      "lon": 17.57870125,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/164637973",
+      "website": "https://www.supernova-trnava.sk/",
+      "nearbySites": [
+        "ejoin go|trnava|jána bottu|jána bottu",
+        "zse drive|trnava|zse tt oc max ferka urbánka|ferka urbánka 7556/11"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/165767507",
+      "name": "Europa Shopping Center Zvolen",
+      "lat": 48.579846399999994,
+      "lon": 19.125385700000002,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/165767507",
+      "website": "https://www.europazvolen.sk/",
+      "nearbySites": [
+        "greenway slovensko|zvolen|europa sc zvolen|námestie snp 63"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/173424504",
+      "name": "Europa Shopping Center",
+      "lat": 48.7302238,
+      "lon": 19.13603495,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/173424504",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|banská bystrica|europa sc banská bystrica #1 (vonkajšie parkovisko)|na troskách 25",
+        "greenway slovensko|banská bystrica|europa sc banská bystrica #2 (vnútorné parkovisko)|na troskách 25",
+        "zse drive|banská bystrica|zse drivex bb oc europa|na troskách 25"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "playground",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/175720754",
+      "name": "Stop Shop",
+      "lat": 48.986703500000004,
+      "lon": 21.2622496,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/175720754",
+      "website": "https://stop-shop.com/sk/slovensko/presov",
+      "nearbySites": [
+        "greenway slovensko|prešov|eperia prešov|arm. gen. svobodu 25",
+        "zse drive|prešov|zse po kaufland sekčov|arm. gen. svobodu 23"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/184904875",
+      "name": "OC Ronex",
+      "lat": 49.43956215,
+      "lon": 18.7907704,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/184904875",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|čadca|tesco čadca|slobody 4b",
+        "mesto čadca|čadca|čadca - mestský úrad|námestie slobody 30 02201",
+        "zse drive|čadca|zse ca kaufland čadca|ul. slobody 3038/4a"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/184904876",
+      "name": "OC Družba",
+      "lat": 49.4389561,
+      "lon": 18.7903347,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/184904876",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|čadca|tesco čadca|slobody 4b",
+        "mesto čadca|čadca|čadca - f. kráľa|f. kráľa 0 02201",
+        "mesto čadca|čadca|čadca - kultúrný dom|moyzesova 0 02201",
+        "mesto čadca|čadca|čadca - mestský úrad|námestie slobody 30 02201"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/192262046",
+      "name": "Stop Shop",
+      "lat": 48.9529427,
+      "lon": 18.1564899,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/192262046",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|dubnica nad váhom|tesco dubnica nad váhom|obchodná 1763/1"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/192626651",
+      "name": "Nákupné centrum Glavica",
+      "lat": 48.2052555,
+      "lon": 16.9884954,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/192626651",
+      "website": "https://www.glavica.sk/",
+      "nearbySites": [
+        "lidl|bratislava|lidl bratislava eisnerova|eisnerova 60",
+        "mol plugee / slovnaft|bratislava|slovnaft bratislava - devínska nová ves|eisnerova"
+      ],
+      "mappedCategories": [
+        "food",
+        "gym",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/195605927",
+      "name": "OC Trebišov",
+      "lat": 48.629147599999996,
+      "lon": 21.71339975,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/195605927",
+      "website": "",
+      "nearbySites": [
+        "antik telecom s.r.o.|trebišov|trebišov kutnohorská #2|kutnohorská, 075 01, trebišov, slovakia",
+        "zse drive|trebišov|zse tv kaufland trebišov|komenského ulica 3884"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/214449127",
+      "name": "OC Galéria",
+      "lat": 48.7564763,
+      "lon": 17.8373796,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/214449127",
+      "website": "",
+      "nearbySites": [
+        "zse drive|nové mesto nad váhom|zse nm kaufland nmnv|malinovského 2664/36a"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/215013737",
+      "name": "OC Váh",
+      "lat": 48.4332816,
+      "lon": 17.7904659,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/215013737",
+      "website": "https://www.ocvah.sk/",
+      "nearbySites": [
+        "greenway slovensko|hlohovec|tesco hlohovec|za váhom 1"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/226119389",
+      "name": "Family Centrum",
+      "lat": 48.6861794,
+      "lon": 17.36274025,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/226119389",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|senica|rp senica|obchodná 7",
+        "zse drive|senica|zse se kaufland senica|obchodná ulica 3",
+        "zse drive|senica|zse se oc klokan senica|obchodná 3691/1"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/228754792",
+      "name": "rebuy stars galéria",
+      "lat": 48.5852452,
+      "lon": 19.1070782,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/228754792",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|zvolen|euronics tpd zvolen mdc|obchodná 11",
+        "greenway slovensko|zvolen|tesco zvolen obchodná|obchodná 9520/4",
+        "ionity|zvolen|ionity zvolen|obchodná 9",
+        "lidl|zvolen|lidl zvolen, obchodná|obchodná 10195/15",
+        "zse drive|zvolen|zse zv mcdonald's obchodná|obchodná 9"
+      ],
+      "mappedCategories": [
+        "playground",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/229317998",
+      "name": "Korzo",
+      "lat": 48.7801113,
+      "lon": 18.60822525,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/229317998",
+      "website": "https://www.ockorzo.sk/",
+      "nearbySites": [
+        "greenway slovensko|prievidza|oc korzo prievidza|nábrežná 1913",
+        "greenway slovensko|prievidza|tesco prievidza mdc|nábrežná 7"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/236472481",
+      "name": "Max",
+      "lat": 47.9958249,
+      "lon": 17.629819400000002,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/236472481",
+      "website": "",
+      "nearbySites": [
+        "zse drive|dunajská streda|zse ds mcdonald's|galantská cesta 12"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/241222608",
+      "name": "My Park Bánovce nad Bebravou",
+      "lat": 48.7294691,
+      "lon": 18.2482174,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/241222608",
+      "website": "https://mypark.eu/banovce-nad-bebravou/",
+      "nearbySites": [
+        "zse drive|bánovce nad bebravou|zse bn kaufland banovce n.b|svätoplukova ulica 1898/17"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/244771153",
+      "name": "Obchodné centrum CUBICON",
+      "lat": 48.158160800000005,
+      "lon": 17.06964905,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/244771153",
+      "website": "",
+      "nearbySites": [
+        "zse drive|bratislava|zse ba oc galéria cubicon|staré grunty 24",
+        "zse drive|bratislava|zse ba rezident slávičie údolie|staré grunty 232"
+      ],
+      "mappedCategories": [
+        "food",
+        "gym",
+        "playground",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/245060747",
+      "name": "OC Galéria Martin",
+      "lat": 49.06220845,
+      "lon": 18.91989505,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/245060747",
+      "website": "https://galeriamartin.sk/",
+      "nearbySites": [
+        "greenway slovensko|martin|tržnica martin|francisciho 1",
+        "zse drive|martin|zse mt oc galéria martin|námestie snp 11376/2"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/245060773",
+      "name": "Nákupné centrum",
+      "lat": 49.06293695,
+      "lon": 18.9184967,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/245060773",
+      "website": "",
+      "nearbySites": [
+        "zse drive|martin|zse mt oc galéria martin|námestie snp 11376/2"
+      ],
+      "mappedCategories": [
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/245062701",
+      "name": "Shopping ARENA",
+      "lat": 48.02862415,
+      "lon": 17.313565349999998,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/245062701",
+      "website": "",
+      "nearbySites": [
+        "mesto šamorín|šamorín|šamorín - gazdovský rad|gazdovský rad 0 93101"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "hotel",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/24944621",
+      "name": "TPD",
+      "lat": 48.1276529,
+      "lon": 17.11507935,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/24944621",
+      "website": "https://www.tpd.sk/",
+      "nearbySites": [
+        "omv emotion|bratislava|omv emotion billa muchovo námestie bratislava|muchovo námestie",
+        "zse drive|bratislava|zse ba tatra banka černyševského|černyševského 48"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/249773039",
+      "name": "Centrum MONAR",
+      "lat": 48.23393765,
+      "lon": 17.25033115,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/249773039",
+      "website": "http://www.monarcentrum.sk/",
+      "nearbySites": [
+        "zse drive|chorvátsky grob|zse sc biedronka chorvatsky grob|-"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/24985922",
+      "name": "Obchodné centrum Galéria",
+      "lat": 48.1771401,
+      "lon": 17.065094950000002,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/24985922",
+      "website": "https://www.ocgaleria.sk/bratislava/",
+      "nearbySites": [
+        "greenway slovensko|bratislava|tesco bratislava lamač ac|lamačská cesta 5959/1",
+        "omv emotion|bratislava|omv emotion #1 lamačská cesta 1b bratislava|lamačská cesta 1b",
+        "omv emotion|bratislava|omv emotion #3 lamačská cesta 1b bratislava|lamačská cesta 1b",
+        "zse drive|bratislava|zse ba mcdonald's lamač|lamačská cesta 1/a"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/26030678",
+      "name": "Optima",
+      "lat": 48.6950825,
+      "lon": 21.23868355,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/26030678",
+      "website": "https://ocoptima.sk/",
+      "nearbySites": [
+        "ejoin go|košice|ejoin oc atrium optima košice|moldavská cesta 32",
+        "tesla supercharger|košice|košice, slovakia|32 moldavská cesta",
+        "zse drive|košice|zse ke oc optima košice|moldavská cesta 32"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/263717998",
+      "name": "Obchodné centrum Dubrawa",
+      "lat": 48.1976924,
+      "lon": 17.034427649999998,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/263717998",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|bratislava|oc dubrawa bratislava|pri hrubej lúke 2"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/26534356",
+      "name": "Obchodné centrum Galéria",
+      "lat": 47.98894665,
+      "lon": 17.633482649999998,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/26534356",
+      "website": "https://www.ocgaleria.sk/dunajska-streda/",
+      "nearbySites": [
+        "ejoin go|dunajská streda|ejoin lipa park dunajská streda|bažantia 7435/3",
+        "greenway slovensko|dunajská streda|tesco dunajská streda|hlavná 75"
+      ],
+      "mappedCategories": [
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/275871853",
+      "name": "OC Krížik",
+      "lat": 48.983322650000005,
+      "lon": 21.25457145,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/275871853",
+      "website": "https://www.ockrizik.sk/",
+      "nearbySites": [
+        "greenway slovensko|prešov|ac tesco hm prešov|košická 6",
+        "greenway slovensko|prešov|oc solivaria prešov|solivarská 14839/1c"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/282546958",
+      "name": "Obchodné centrum Malavia",
+      "lat": 48.433255599999995,
+      "lon": 17.0281893,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/282546958",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|malacky|tesco malacky|pezinská 35a",
+        "zse drive|malacky|zse ma oc malavia malacky|pezinská 11/a"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/283546627",
+      "name": "The Mall Trnava",
+      "lat": 48.36818025,
+      "lon": 17.6127462,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/283546627",
+      "website": "https://www.themalltrnava.sk/",
+      "nearbySites": [
+        "ejoin go|trnava|ejoin the mall trnava|nová 8679/6b",
+        "zse drive|trnava|zse tt kaufland trnava nová|nová 8674/ 6a"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/287143220",
+      "name": "Obchodné centrum Galéria Nitra",
+      "lat": 48.3117687,
+      "lon": 18.0693391,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/287143220",
+      "website": "https://www.ocgaleria.sk/nitra/",
+      "nearbySites": [
+        "greenway slovensko|nitra|tesco nitra|bratislavská 5b"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/288881384",
+      "name": "Tulip",
+      "lat": 49.084778400000005,
+      "lon": 18.923903199999998,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/288881384",
+      "website": "https://tulip.sk/",
+      "nearbySites": [
+        "zse drive|martin|zse mt oc tulip center martin|pltníky 2"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/31262759",
+      "name": "Supernova Max",
+      "lat": 48.8907583,
+      "lon": 18.0561146,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/31262759",
+      "website": "https://www.supernova-trencin.sk/",
+      "nearbySites": [
+        "greenway slovensko|trenčín|city park merina trenčín mdc|gen. m.r. štefánika -",
+        "zse drive|trencin|zse tn kaufland trencin pod sokolice|gen. m. r. štefánika 7885",
+        "zse drive|trenčín|zse tn mcdonald's pod sokolice|gen. m. r. štefánika 19",
+        "zse drive|trenčín|zse tn oc max m.r.štefánika|gen. m.r. štefánika 426"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/317585230",
+      "name": "OC Forum Poprad",
+      "lat": 49.0535232,
+      "lon": 20.298895,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/317585230",
+      "website": "https://forumpoprad.sk/",
+      "nearbySites": [
+        "zse drive|poprad|zse pp oc fórum|námestie svätého egídia 3290/124"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/31966420",
+      "name": "R1 centrum",
+      "lat": 48.16958645,
+      "lon": 17.155896499999997,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/31966420",
+      "website": "https://www.r1centrum.sk/",
+      "nearbySites": [
+        "shell recharge|bratislava|bratislava rožňavská|rožňavská 6",
+        "zse drive|bratislava|zse ba freshmarket|rožňavská 1a"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "osm:way/320923865",
+      "name": "Nákupný park",
+      "lat": 48.9286675,
+      "lon": 21.91076255,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/320923865",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|humenné|ejoin oc avenue humenné|štefánikova 16",
+        "zse drive|humenné|zse he kaufland humenné|štefánikova 5684/50"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/322834097",
+      "name": "Obchodný dom Fix",
+      "lat": 48.95801915,
+      "lon": 18.1737908,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/322834097",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|dubnica nad váhom|ejoin oc astra dubnica|námestie matice slovenskej 4261/21",
+        "lidl|dubnica nad váhom|lidl dubnica nad váhom pod hájom|pod hájom 200"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/323147995",
+      "name": "Obchodný dom Máj",
+      "lat": 48.960206799999995,
+      "lon": 18.17339405,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/323147995",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|dubnica nad váhom|ejoin oc astra dubnica|námestie matice slovenskej 4261/21",
+        "lidl|dubnica nad váhom|lidl dubnica nad váhom pod hájom|pod hájom 200"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "osm:way/334059027",
+      "name": "OC IDEA",
+      "lat": 48.68014265,
+      "lon": 21.288874999999997,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/334059027",
+      "website": "https://www.ocidea.sk/",
+      "nearbySites": [
+        "greenway slovensko|košice|tesco košice nad jazerom|napájadlá 16"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "playground",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/334381306",
+      "name": "Obchodná galéria Naša",
+      "lat": 48.68353705,
+      "lon": 21.2846475,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/334381306",
+      "website": "https://www.ognasa.sk/kosice/",
+      "nearbySites": [
+        "zse drive|košice|zse ke kaufland nad jazerom|kaufland, napájadlá 1/d",
+        "zse drive|košice|zse ke kaufland nad jazerom|napájadlá 1/d"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/340970423",
+      "name": "OC Madaras",
+      "lat": 48.935257,
+      "lon": 20.57608625,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/340970423",
+      "website": "https://www.ocmadaras.sk/",
+      "nearbySites": [
+        "ejoin go|spišská nová ves|ejoin oc madaras špišská n. ves|mlynská 39"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/352867271",
+      "name": "NC Vajnoria",
+      "lat": 48.1996707,
+      "lon": 17.19632945,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/352867271",
+      "website": "https://vajnoria.sk/",
+      "nearbySites": [
+        "lidl|bratislava|lidl bratislava, pri starom letisku|pri starom letisku"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/356841850",
+      "name": "Korzo Bratislava Shopping Park",
+      "lat": 48.1704118,
+      "lon": 17.182001800000002,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/356841850",
+      "website": "https://www.spkorzo.sk/",
+      "nearbySites": [
+        "ejoin go|bratislava|ejoin hub oc korzo bratislava|pestovateľská 4318/13"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/365110476",
+      "name": "MY Park Galanta",
+      "lat": 48.20090605,
+      "lon": 17.73295215,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/365110476",
+      "website": "https://mypark.eu/galanta/",
+      "nearbySites": [
+        "zse drive|galanta|zse ga kaufland galanta|esterházyovcov 2381/26"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/372647308",
+      "name": "Ditúria",
+      "lat": 48.2183891,
+      "lon": 18.60708415,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/372647308",
+      "website": "https://dituria.sk/",
+      "nearbySites": [
+        "zse drive|levice|zse lv oc dituria|sv. michala 5"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/391742813",
+      "name": "Central",
+      "lat": 48.15701455,
+      "lon": 17.12969075,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/391742813",
+      "website": "https://www.central.sk/",
+      "nearbySites": [
+        "zse drive|bratislava|zse ba oc central|metodova 6"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "hotel",
+        "playground",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/396437395",
+      "name": "Obchodný dom Astra",
+      "lat": 48.95887725,
+      "lon": 18.17407645,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/396437395",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|dubnica nad váhom|ejoin oc astra dubnica|námestie matice slovenskej 4261/21",
+        "lidl|dubnica nad váhom|lidl dubnica nad váhom pod hájom|pod hájom 200"
+      ],
+      "mappedCategories": [
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/398469881",
+      "name": "Galéria Lučenec",
+      "lat": 48.3310235,
+      "lon": 19.661202850000002,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/398469881",
+      "website": "https://galerialc.sk/",
+      "nearbySites": [
+        "greenway slovensko|lučenec|oc galéria lučenec|námestie republiky 32",
+        "zse drive|lucenec|zse lc od prior|od prior"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/415839415",
+      "name": "City Arena",
+      "lat": 48.3740028,
+      "lon": 17.59307085,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/415839415",
+      "website": "https://mall.cityarena.tt/",
+      "nearbySites": [
+        "ejoin go|trnava|spartakovská – dc|spartakovská – dc",
+        "zse drive|trnava|zse tt city arena [-2 floor blue zone e] dc wb|kollárova 555/20",
+        "zse drive|trnava|zse tt city arena trnava [-2 floor blue zone e]|kollárova 555/20",
+        "zse drive|trnava|zse tt mcdonald's hlboká|hlboká 4",
+        "zse drive|trnava|zse tt rezident kollárová|kollárová 25"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/429642046",
+      "name": "MY Park Zlaté Moravce",
+      "lat": 48.39185295,
+      "lon": 18.3935252,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/429642046",
+      "website": "https://mypark.eu/zlate-moravce/",
+      "nearbySites": [
+        "zse drive|zlaté moravce|zse zm kaufland zlaté moravce|továrenská 35"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/440751925",
+      "name": "Nákupné centrum",
+      "lat": 49.08224475,
+      "lon": 18.9222921,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/440751925",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|martin|tesco martin oc turiec ac|obchodné centrum turiec 1",
+        "shell recharge|martin|martin obchodné centrum|budovateľov 5",
+        "zse drive|martin|zse mt oc tulip center martin|pltníky 2"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/457721843",
+      "name": "City Market",
+      "lat": 49.0770757,
+      "lon": 19.3158571,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/457721843",
+      "website": "",
+      "nearbySites": [
+        "lidl|ružomberok|lidl ružomberok|bystrická cesta 5125"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/460331693",
+      "name": "ZOC Koral",
+      "lat": 48.9990254,
+      "lon": 21.26845325,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/460331693",
+      "website": "https://www.zockoral.sk/",
+      "nearbySites": [
+        "zse drive|prešov|zse po mcdonald's sekčov|vihorlatská 13591/2b"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "playground"
+      ]
+    },
+    {
+      "id": "osm:way/461974911",
+      "name": "R1 centrum",
+      "lat": 48.16980645,
+      "lon": 17.1551906,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/461974911",
+      "website": "https://www.r1centrum.sk/",
+      "nearbySites": [
+        "shell recharge|bratislava|bratislava rožňavská|rožňavská 6",
+        "zse drive|bratislava|zse ba freshmarket|rožňavská 1a"
+      ],
+      "mappedCategories": [
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/47297134",
+      "name": "OD Univerzál",
+      "lat": 48.189598950000004,
+      "lon": 17.72820415,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/47297134",
+      "website": "",
+      "nearbySites": [
+        "omv emotion|galanta|omv emotion billa šafárikova 43 galanta|šafárikova 43"
+      ],
+      "mappedCategories": [
+        "food",
+        "gym",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/478091161",
+      "name": "S1 Center",
+      "lat": 48.80809495,
+      "lon": 19.6297298,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/478091161",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|brezno|fraňa kráľa|fraňa kráľa",
+        "greenway slovensko|brezno|tesco brezno|československej armády 59",
+        "lidl|brezno|lidl brezno|československej armády 68",
+        "zse drive|brezno|zse br kaufland brezno|banisko 2969/2a"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/480616352",
+      "name": "Klokan Piešťany II",
+      "lat": 48.590425100000004,
+      "lon": 17.80123555,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/480616352",
+      "website": "https://oc-klokan.sk/piestany-ii/",
+      "nearbySites": [
+        "greenway slovensko|piešťany|tesco piešťany mdc|n. teslu 4711/25",
+        "mol plugee / slovnaft|piešťany|slovnaft piešťany vrbovská|vrbovská cesta",
+        "zse drive|piešťany|zse pn mcdonald's|n. teslu 4711/25"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/4867151",
+      "name": "Cassovia",
+      "lat": 48.69604935,
+      "lon": 21.2515072,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/4867151",
+      "website": "http://www.cassoviaoc.sk/",
+      "nearbySites": [
+        "ejoin go|košice|ejoin oc cassovia košice|pri prachárni 4",
+        "shell recharge|košice|cassovia košice|pri prachárni 4",
+        "shell recharge|košice|košice alejová|alejova ul."
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/489168021",
+      "name": "Nákupné centrum Cassale",
+      "lat": 48.37019505,
+      "lon": 17.56843515,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/489168021",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|trnava|ludvika van beethovena|ludvika van beethovena"
+      ],
+      "mappedCategories": [
+        "food",
+        "gym",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/497332515",
+      "name": "Benátky",
+      "lat": 48.55612235,
+      "lon": 18.1808902,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/497332515",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|topoľčany|tesco topoľčany mdc|martina benku 1/a 4590",
+        "lidl|topoľčany|lidl topoľčany, p.o. hviezdoslava|pavla országha hviezdoslava 1"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/49977842",
+      "name": "OC Mólo",
+      "lat": 48.2775068,
+      "lon": 17.2543857,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/49977842",
+      "website": "https://www.molo.sk/",
+      "nearbySites": [
+        "greenway slovensko|pezinok|tesco pezinok|myslenická 4440/2b",
+        "lidl|pezinok|lidl pezinok okružná|okružná 4783/1"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/5030956",
+      "name": "New Living Center",
+      "lat": 48.1678382,
+      "lon": 17.157319299999997,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/5030956",
+      "website": "https://www.newlivingcenter.sk/",
+      "nearbySites": [
+        "shell recharge|bratislava|bratislava rožňavská|rožňavská 6",
+        "zse drive|bratislava|zse ba freshmarket|rožňavská 1a"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/50506287",
+      "name": "Centrum pod Juhom",
+      "lat": 48.87284995,
+      "lon": 18.03473925,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/50506287",
+      "website": "",
+      "nearbySites": [
+        "lidl|trenčín|lidl trenčín, soblahovská|soblahovská 6788"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/518576359",
+      "name": "InterCora Dubnička",
+      "lat": 48.72665685,
+      "lon": 18.25322295,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/518576359",
+      "website": "",
+      "nearbySites": [
+        "lidl|bánovce nad bebravou|lidl bánovce nad bebravou|svätoplukova"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/51949720",
+      "name": "Galéria",
+      "lat": 48.71495725,
+      "lon": 21.23817005,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/51949720",
+      "website": "https://www.galeriakosice.sk/",
+      "nearbySites": [
+        "zse drive|košice - mestská časť západ|zse drivex ke oc galéria|toryská 5",
+        "zse drive|košice|zse ke oc galeria|toryská 5"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/521041464",
+      "name": "Terminal Vlak Bus Shopping",
+      "lat": 48.7349815,
+      "lon": 19.1605061,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/521041464",
+      "website": "",
+      "nearbySites": [
+        "zse drive|banská bystrica|zse bb oc terminál|29. augusta 6189/37"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/5215164",
+      "name": "Polus",
+      "lat": 48.16862055,
+      "lon": 17.1397807,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/5215164",
+      "website": "https://polus.sk/",
+      "nearbySites": [
+        "ejoin go|bratislava|ejoin oc vivo!|vajnorská ulica 10645/100",
+        "greenway slovensko|bratislava|polus bratislava|junácka 10",
+        "zse drive|bratislava|zse ba miestny úrad junácka|junácka 1"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/53778780",
+      "name": "Aupark",
+      "lat": 48.13329965,
+      "lon": 17.1081674,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/53778780",
+      "website": "https://www.aupark-bratislava.sk",
+      "nearbySites": [
+        "digital park i, a.s.|bratislava|digital park i - einsteinova 21|einsteinova 21 851 01",
+        "ejoin go|bratislava|ejoin aupark bratislava|einsteinova 18",
+        "greenway slovensko|bratislava|aupark bratislava ac - podzemné parkovisko (pod aupark tower)|einsteinova 24",
+        "greenway slovensko|bratislava|aupark bratislava dc - parkovací dom (1. poschodie)|einsteinova 18",
+        "tesla supercharger|bratislava|bratislava, slovakia - einsteinova|3541/18 einsteinova",
+        "zse drive|bratislava|zse ba aupark|einsteinova 3541/18",
+        "zse drive|bratislava|zse drivex ba aupark|einsteinova 3541/18"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/541890440",
+      "name": "Nákupné centrum Lipa Park",
+      "lat": 48.75292495,
+      "lon": 21.898146699999998,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/541890440",
+      "website": "https://www.lipapark.sk/prevadzka-michalovce/",
+      "nearbySites": [
+        "ejoin go|michalovce|ejoin lipa park michalovce|humenská cesta 4"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/543772197",
+      "name": "Eperia Shopping Mall",
+      "lat": 48.989334,
+      "lon": 21.2629358,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/543772197",
+      "website": "https://www.eperia.sk/",
+      "nearbySites": [
+        "greenway slovensko|prešov|eperia prešov|arm. gen. svobodu 25",
+        "lidl|prešov|lidl prešov rusínska|rusínska 1",
+        "zse drive|prešov|zse po kaufland sekčov|arm. gen. svobodu 23"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/54468117",
+      "name": "OC Kocka",
+      "lat": 48.6603145,
+      "lon": 20.531391149999997,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/54468117",
+      "website": "https://ockocka.sk/oc-kocka-roznava/",
+      "nearbySites": [
+        "lidl|rožňava|lidl rožňava šafárikova|šafárikova 50",
+        "zse drive|rožňava|zse rv oc kocka rožňava|rožňava, 163 kósu - schoppera"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/547449517",
+      "name": "OC IDEA",
+      "lat": 48.99317455,
+      "lon": 18.2304569,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/547449517",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|ilava|ejoin oc idea ilava (billa)|ľ. štúra 385/7",
+        "ejoin go|ilava|ejoin oc idea ilava (oliva)|ľ. štúra 385/7",
+        "lidl|ilava|lidl ilava, ľ. štúra|ľ. štúra 490"
+      ],
+      "mappedCategories": [
+        "food",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/550166797",
+      "name": "LipaPark",
+      "lat": 48.542555449999995,
+      "lon": 19.4017044,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/550166797",
+      "website": "https://www.lipapark.sk/prevadzka-detva/",
+      "nearbySites": [
+        "ejoin go|detva|ejoin lipa park detva|štúrova 3428/92",
+        "greenway slovensko|detva|tesco detva ac|štúrova 3216",
+        "zse drive|detva|zse dt lipa park detva|štúrova 3428/92"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/55098720",
+      "name": "CityMarket",
+      "lat": 48.591114399999995,
+      "lon": 17.803949600000003,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/55098720",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|piešťany|tesco piešťany mdc|n. teslu 4711/25",
+        "mol plugee / slovnaft|piešťany|slovnaft piešťany vrbovská|vrbovská cesta",
+        "zse drive|piešťany|zse pn mcdonald's|n. teslu 4711/25"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/55098786",
+      "name": "CityMarket",
+      "lat": 48.5908503,
+      "lon": 17.80621815,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/55098786",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|piešťany|tesco piešťany mdc|n. teslu 4711/25",
+        "zse drive|piešťany|zse pn mcdonald's|n. teslu 4711/25"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/556752856",
+      "name": "OC Kriváň",
+      "lat": 49.0493399,
+      "lon": 20.29193505,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/556752856",
+      "website": "http://www.ockrivan.sk/",
+      "nearbySites": [
+        "greenway slovensko|poprad|max poprad|dlhé hony 1",
+        "lidl|poprad|lidl poprad moyzesova|moyzesova 2",
+        "phillip a.s.|poprad|poprad dlhé hony|dlhé hony 5734/15 058 01"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/57893060",
+      "name": "OC Aquario",
+      "lat": 48.00011945,
+      "lon": 18.1539441,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/57893060",
+      "website": "https://www.aquarionovezamky.sk/",
+      "nearbySites": [
+        "greenway slovensko|nové zámky|tesco nové zámky mdc|nitrianska cesta 111"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "playground",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/57896554",
+      "name": "Stop Shop",
+      "lat": 48.00126725,
+      "lon": 18.1553021,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/57896554",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|nové zámky|tesco nové zámky mdc|nitrianska cesta 111",
+        "zse drive|nové zámky|zse nz mcdonald's nitrianska|nitrianska cesta 110"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/58172778",
+      "name": "Wigwam",
+      "lat": 47.76028085,
+      "lon": 18.121810500000002,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/58172778",
+      "website": "",
+      "nearbySites": [
+        "zse drive|komárno|zse kn oc klokan komárno ii.|eötvösa 23"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/58175615",
+      "name": "Family center",
+      "lat": 47.7644528,
+      "lon": 18.0983959,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/58175615",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|komárno|tesco komárno mdc|bratislavská cesta 4018",
+        "lidl|komárno|lidl komárno, a.jedlíka|á. jedlíka 5327"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/58177025",
+      "name": "Komárno shopping center",
+      "lat": 47.760569649999994,
+      "lon": 18.1262969,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/58177025",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|komárno|nám. m. r. štefánika|nám. m. r. štefánika",
+        "omv emotion|komárno|omv emotion billa mederčská 4335 komárno|mederčská 4335"
+      ],
+      "mappedCategories": [
+        "food",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/58273657",
+      "name": "OC PROMENADA",
+      "lat": 48.319522,
+      "lon": 18.092845099999998,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/58273657",
+      "website": "https://promenadanitra.sk/",
+      "nearbySites": [
+        "ejoin go|nitra|ejoin living park promenáda|napervilská 5"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "playground",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/58640349",
+      "name": "Stop Shop",
+      "lat": 49.07148405,
+      "lon": 19.3159489,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/58640349",
+      "website": "https://www.kaufland.sk/",
+      "nearbySites": [
+        "ejoin go|ružomberok|roveň – bystrická cesta|roveň – bystrická cesta",
+        "zse drive|ružomberok|zse rk kaufland ružomberok|bystrická cesta 4800"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/58934529",
+      "name": "OD Termál",
+      "lat": 48.9090791,
+      "lon": 18.1678426,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/58934529",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|trenčianske teplice|hotel panorama trenčianske teplice|nádražná 12"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/58968396",
+      "name": "Stop Shop",
+      "lat": 49.13202255,
+      "lon": 18.330200499999997,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/58968396",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|púchov|tesco púchov|okružná 1"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/59155305",
+      "name": "Jaspark",
+      "lat": 48.1900621,
+      "lon": 17.724252800000002,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/59155305",
+      "website": "",
+      "nearbySites": [
+        "omv emotion|galanta|omv emotion billa šafárikova 43 galanta|šafárikova 43"
+      ],
+      "mappedCategories": [
+        "food",
+        "playground",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/59155771",
+      "name": "OC Sady",
+      "lat": 48.187071849999995,
+      "lon": 17.72710205,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/59155771",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|galanta|tesco galanta|drevená 762/2"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/59157867",
+      "name": "Galaxia",
+      "lat": 48.190134799999996,
+      "lon": 17.7293102,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/59157867",
+      "website": "",
+      "nearbySites": [
+        "omv emotion|galanta|omv emotion billa šafárikova 43 galanta|šafárikova 43"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/59268147",
+      "name": "Kocka",
+      "lat": 48.38617,
+      "lon": 18.387730599999998,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/59268147",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|zlaté moravce|tesco zlaté moravce|hviezdoslavova 3"
+      ],
+      "mappedCategories": [
+        "gym",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/59268934",
+      "name": "Obchodný dom TeKOV",
+      "lat": 48.3857425,
+      "lon": 18.38888845,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/59268934",
+      "website": "http://odtekov.sk/",
+      "nearbySites": [
+        "greenway slovensko|zlaté moravce|tesco zlaté moravce|hviezdoslavova 3"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/60743797",
+      "name": "Stop Shop",
+      "lat": 48.74381535,
+      "lon": 21.92080885,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/60743797",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|michalovce|tesco michalovce|sobranecká cesta 5910"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/60743942",
+      "name": "Zemplin shopping center",
+      "lat": 48.759647,
+      "lon": 21.9161948,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/60743942",
+      "website": "",
+      "nearbySites": [
+        "zse drive|michalovce|zse mi kaufland michalovce p.o.hviezdoslava|p. o. hviezdoslava 1"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/60895021",
+      "name": "Retro",
+      "lat": 48.1517355,
+      "lon": 17.15769195,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/60895021",
+      "website": "https://www.retroshopping.sk/",
+      "nearbySites": [
+        "ejoin go|bratislava|ejoin oc retro bratislava (garáž)|nevädzova 6",
+        "ejoin go|bratislava|ejoin oc retro bratislava (outside)|nevädzova 6",
+        "zse drive|bratislava|zse ba oc retro|nevädzová 6"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/61369008",
+      "name": "OC Point",
+      "lat": 48.4132683,
+      "lon": 20.32113905,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/61369008",
+      "website": "https://ocpoint.sk/prevadzka/oc-point-tornala/",
+      "nearbySites": [
+        "ejoin go|tornaľa|ejoin op centrum tornaľa|školská",
+        "lidl|tornaľa|lidl tornaľa, mierová ulica|mierová"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/61384106",
+      "name": "OC Kocka",
+      "lat": 48.21939385,
+      "lon": 17.400865850000002,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/61384106",
+      "website": "https://ockocka.sk/oc-kocka-senec/",
+      "nearbySites": [
+        "zse drive|senec|zse sc senec hurbanova sídlisko|hurbanova 3659",
+        "zse drive|senec|zse sc senec hurbanova|hurbanova",
+        "zse drive|senec|zse sc senec jesenskeho juh|jesenského",
+        "zse drive|senec|zse sc senec lichnerova|lichnerova",
+        "zse drive|senec|zse sc senec mierove namestie|mierové námestie"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/615460060",
+      "name": "SC POINT",
+      "lat": 48.73153915,
+      "lon": 19.13930875,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/615460060",
+      "website": "https://www.scpoint.sk/",
+      "nearbySites": [
+        "greenway slovensko|banská bystrica|europa sc banská bystrica #1 (vonkajšie parkovisko)|na troskách 25",
+        "greenway slovensko|banská bystrica|europa sc banská bystrica #2 (vnútorné parkovisko)|na troskách 25",
+        "zse drive|banská bystrica|zse drivex bb oc europa|na troskách 25"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/61594481",
+      "name": "OD Saratov",
+      "lat": 48.19261435,
+      "lon": 17.0341247,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/61594481",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|bratislava|od saratov bratislava|saratovská 13",
+        "zse drive|bratislava|zse ba rezident saratovská ac cl ns|bratislava, dúbravka, saratovska"
+      ],
+      "mappedCategories": [
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/61633287",
+      "name": "Nákupné centrum",
+      "lat": 48.02688955,
+      "lon": 17.309964899999997,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/61633287",
+      "website": "",
+      "nearbySites": [
+        "mesto šamorín|šamorín|šamorín - gazdovský rad|gazdovský rad 0 93101"
+      ],
+      "mappedCategories": [
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/617970878",
+      "name": "Trinity",
+      "lat": 49.437828800000005,
+      "lon": 18.790870050000002,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/617970878",
+      "website": "",
+      "nearbySites": [
+        "mesto čadca|čadca|čadca - f. kráľa|f. kráľa 0 02201",
+        "mesto čadca|čadca|čadca - mestský úrad|námestie slobody 30 02201"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/623530813",
+      "name": "Shopping Park Solivaria",
+      "lat": 48.985043899999994,
+      "lon": 21.25367555,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/623530813",
+      "website": "https://www.solivaria.com/",
+      "nearbySites": [
+        "greenway slovensko|prešov|oc solivaria prešov|solivarská 14839/1c"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/62404740",
+      "name": "Nákupné centrum",
+      "lat": 48.97814485,
+      "lon": 21.330500649999998,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/62404740",
+      "website": "",
+      "nearbySites": [
+        "perun electromobility s.r.o.|ruská nová ves|eperun ruská nová ves|ruská nová ves 249, 080 05 ruská nová ves, slovensko | ruská nová ves 80, 080 05 ruská nová ves, slovensko"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "osm:way/631846631",
+      "name": "Nákupné centrum",
+      "lat": 49.0877538,
+      "lon": 18.93111965,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/631846631",
+      "website": "",
+      "nearbySites": [
+        "lidl|martin|lidl martin dúbravca|dúbravca 12101/3b",
+        "zse drive|martin|zse mt kaufland košúty|dúbravca 10643/3a",
+        "zse drive|martin|zse mt mcdonald's|jilemnického 10810"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/639945234",
+      "name": "ShopBox",
+      "lat": 48.7267419,
+      "lon": 21.2938396,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/639945234",
+      "website": "https://shopbox.sk/",
+      "nearbySites": [
+        "lidl|košice|lidl košice, herlianska|herlianska 1980/58",
+        "zse drive|košická nová ves|zse ke shopbox|herlianska 60"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/640390869",
+      "name": "S1 center",
+      "lat": 48.262328,
+      "lon": 19.824092800000003,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/640390869",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|fiľakovo|tesco fiľakovo|biskupická 2056/48/a"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/690962596",
+      "name": "CITYBOX",
+      "lat": 47.98202605,
+      "lon": 18.16508675,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/690962596",
+      "website": "http://www.citybox-nz.sk/",
+      "nearbySites": [
+        "lidl|nové zámky|lidl nové zámky g.bethlena|g. bethlena 2c"
+      ],
+      "mappedCategories": [
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/690962601",
+      "name": "Lipa Park",
+      "lat": 47.9800005,
+      "lon": 18.15441115,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/690962601",
+      "website": "https://www.lipapark.sk/prevadzka-nove-zamky/",
+      "nearbySites": [
+        "ejoin go|nové zámky|ejoin lipa park nové zámky|svetozára hurbana"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/701584076",
+      "name": "Lipa Park",
+      "lat": 48.346368299999995,
+      "lon": 19.0672421,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/701584076",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|krupina|ejoin lipa park krupina|železničná 3111/4"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/73310117",
+      "name": "Obchodné centrum Adria",
+      "lat": 49.08045855,
+      "lon": 19.30527915,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/73310117",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|ružomberok|námestie a. hlinku (ac)|námestie a. hlinku (ac)",
+        "ejoin go|ružomberok|námestie a. hlinku (dc)|námestie a. hlinku (dc)"
+      ],
+      "mappedCategories": [
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/73311811",
+      "name": "Nákupné centrum",
+      "lat": 49.08328555,
+      "lon": 19.304974350000002,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/73311811",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|ružomberok|centrum – denný stacionár|centrum – denný stacionár",
+        "ejoin go|ružomberok|námestie a. hlinku (ac)|námestie a. hlinku (ac)",
+        "ejoin go|ružomberok|námestie a. hlinku (dc)|námestie a. hlinku (dc)"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "osm:way/73312520",
+      "name": "Nákupné centrum",
+      "lat": 49.07979065,
+      "lon": 19.30519085,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/73312520",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|ružomberok|centrum ľudovíta štúra|centrum ľudovíta štúra",
+        "ejoin go|ružomberok|námestie a. hlinku (ac)|námestie a. hlinku (ac)",
+        "ejoin go|ružomberok|námestie a. hlinku (dc)|námestie a. hlinku (dc)"
+      ],
+      "mappedCategories": [
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/74730169",
+      "name": "OC Kocka",
+      "lat": 48.71898735,
+      "lon": 18.256733750000002,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/74730169",
+      "website": "https://ockocka.sk/portfolio-item/oc-kocka-banovce-nad-bebravou/",
+      "nearbySites": [
+        "greenway slovensko|bánovce nad bebravou|tesco bánovce nad bebravou mdc|námestie ľudovíta štúra 2/2"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "osm:way/757220732",
+      "name": "Jama",
+      "lat": 48.5558832,
+      "lon": 18.1769799,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/757220732",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|topoľčany|tesco topoľčany mdc|martina benku 1/a 4590",
+        "lidl|topoľčany|lidl topoľčany, p.o. hviezdoslava|pavla országha hviezdoslava 1",
+        "zse drive|topoľčany|zse to kaufland topolčany|streďanská 4598/ 25a"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/770530132",
+      "name": "OC Torysa",
+      "lat": 49.00070465,
+      "lon": 21.229401099999997,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/770530132",
+      "website": "",
+      "nearbySites": [
+        "zse drive|prešov|zse po kaufland prešov levočská|levočská 11285/40"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/793488293",
+      "name": "Accept",
+      "lat": 49.01331985,
+      "lon": 21.25893505,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/793488293",
+      "website": "https://www.retailparklubotice.sk/",
+      "nearbySites": [
+        "ejoin go|ľubotice|ejoin oc accept ľubotice|bardejovská",
+        "zse drive|presov|zse po kaufland presov lubotice|bardejovská 7334/1a"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/8023582",
+      "name": "Shopping park Soravia",
+      "lat": 48.184007550000004,
+      "lon": 17.173454550000002,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/8023582",
+      "website": "",
+      "nearbySites": [
+        "zse drive|bratislava|zse ba mcdonald's rožňavská|rožňavská 5363/34"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/815888360",
+      "name": "Klokan Piešťany I",
+      "lat": 48.58733895,
+      "lon": 17.81415295,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/815888360",
+      "website": "https://oc-klokan.sk/piestany-i/",
+      "nearbySites": [
+        "lidl|piešťany|lidl piešťany|bratislavská 114"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/82278365",
+      "name": "OC Arkadia",
+      "lat": 48.38767475,
+      "lon": 17.5998338,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/82278365",
+      "website": "https://retail.immofinanz.com/sk/trnava",
+      "nearbySites": [
+        "ejoin go|trnava|ejoin arkadia trnava|veterná 40/a",
+        "ejoin go|trnava|poštová|poštová",
+        "greenway slovensko|trnava|tesco trnava|veterná 40",
+        "omv emotion|trnava|trnava veterná|veterná"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/82278919",
+      "name": "OC Galéria",
+      "lat": 48.3875247,
+      "lon": 17.6011443,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/82278919",
+      "website": "https://www.ocgaleria.sk/trnava/",
+      "nearbySites": [
+        "ejoin go|trnava|ejoin arkadia trnava|veterná 40/a",
+        "ejoin go|trnava|poštová|poštová",
+        "greenway slovensko|trnava|tesco trnava|veterná 40",
+        "omv emotion|trnava|trnava veterná|veterná"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/82279209",
+      "name": "Business Centrum Aquapolis",
+      "lat": 48.3847813,
+      "lon": 17.600332299999998,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/82279209",
+      "website": "",
+      "nearbySites": [
+        "lidl|trnava|lidl trnava vladimíra clementisa|vladimíra clementisa 41e",
+        "omv emotion|trnava|trnava veterná|veterná",
+        "zse drive|trnava|zse tt kaufland trnava v.clementisa|vl. clementisa 7281/41",
+        "zse drive|trnava|zse tt kaufland trnava v.clementisa|vladimíra clementisa 7281/41"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/82412536",
+      "name": "NOVUM Prešov",
+      "lat": 48.992720649999995,
+      "lon": 21.24254775,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/82412536",
+      "website": "https://novumpresov.sk/",
+      "nearbySites": [
+        "ejoin go|prešov|ejoin oc novum prešov|námestie legionárov"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/82529292",
+      "name": "Centro Nitra",
+      "lat": 48.309214749999995,
+      "lon": 18.0989182,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/82529292",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|nitra|ejoin coop jednota nitra|boženy slančíkovej 1",
+        "zse drive|nitra|zse nr oc centro nitra|akademická 1651/1a"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/829440538",
+      "name": "S1 center",
+      "lat": 48.60817685,
+      "lon": 20.991608900000003,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/829440538",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|moldava nad bodvou|tesco moldava nad bodvou ac|rožňavská 609/23",
+        "lidl|moldava nad bodvou|lidl moldava nad bodvou|rožňavská 1407/19b"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/829898609",
+      "name": "Nivy",
+      "lat": 48.14684765,
+      "lon": 17.12879985,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/829898609",
+      "website": "https://nivy.com/",
+      "nearbySites": [
+        "cbc i - ii a. s.|bratislava|cbc i-ii - vonkajšie parkovisko|karadžičova 8 821 08",
+        "zse drive|bratislava|zse ba stanica nivy c-2pp ac wb nab1|mlynské nivy 5a",
+        "zse drive|bratislava|zse ba stanica nivy c-2pp ac wb nab2|mlynské nivy 5a",
+        "zse drive|bratislava|zse ba stanica nivy c-2pp ac wb nab3|mlynské nivy 5a",
+        "zse drive|bratislava|zse ba stanica nivy c-2pp ac wb nab4|mlynské nivy 5a",
+        "zse drive|bratislava|zse ba stanica nivy c-2pp ac wb nab5|mlynské nivy 5a",
+        "zse drive|bratislava|zse ba stanica nivy c-2pp ac wb nab6|mlynské nivy 5a",
+        "zse drive|bratislava|zse drivex ba oc nivy -2pp|mlynské nivy 5a"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/83391937",
+      "name": "Klinec",
+      "lat": 49.40603900000001,
+      "lon": 19.477992,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/83391937",
+      "website": "",
+      "nearbySites": [
+        "lidl|námestovo|lidl námestovo|štefánikova"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/834295126",
+      "name": "MY Park Stará Ľubovňa",
+      "lat": 49.30564575,
+      "lon": 20.6857239,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/834295126",
+      "website": "https://mypark.eu/stara-lubovna/",
+      "nearbySites": [
+        "lidl|stará ľubovňa|lidl stará ľubovňa|popradská 68",
+        "zse drive|stará ľubovňa|zse sl kaufland stará ľubovňa|popradská 1777/71"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/84017816",
+      "name": "Supernova Max",
+      "lat": 48.3172403,
+      "lon": 18.1035144,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/84017816",
+      "website": "https://www.supernova-nitra.sk/",
+      "nearbySites": [
+        "greenway slovensko|nitra|max nitra mdc|chrenovská 30",
+        "zse drive|nitra|zse nr oc max|chrenovská 30"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/84018218",
+      "name": "Mlyny Nitra",
+      "lat": 48.3070311,
+      "lon": 18.086476,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/84018218",
+      "website": "https://www.mlyny-nitra.sk/",
+      "nearbySites": [
+        "greenway slovensko|nitra|oc mlyny nitra|štefánikova trieda 61",
+        "zse drive|nitra|zse nr wilsonovo nabrezie nitra|wilsonovo nábrežie 160/84"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/849347767",
+      "name": "Korzo Komárno",
+      "lat": 47.763598200000004,
+      "lon": 18.0934806,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/849347767",
+      "website": "https://www.korzokomarno.sk/",
+      "nearbySites": [
+        "lidl|komárno|lidl komárno, a.jedlíka|á. jedlíka 5327",
+        "zse drive|komárno|zse kn oc korzo komárno|á. jedlíka 5566/5g"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/863528449",
+      "name": "Avion Shopping Park",
+      "lat": 48.166277,
+      "lon": 17.18114285,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/863528449",
+      "website": "https://www.avion.sk/",
+      "nearbySites": [
+        "elmark plus s.r.o.|bratislava-ružinov|elmark plus · bratislava-ružinov|bratislava-ružinov, bratislavský kraj",
+        "greenway slovensko|bratislava|avion #1 bratislava|ivanská cesta 16.",
+        "greenway slovensko|bratislava|avion #3 bratislava|ivanská cesta 14",
+        "tesla supercharger|bratislava|bratislava, slovakia - ivanská cesta|14 ivanská cesta"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/895022680",
+      "name": "Nákupné centrum",
+      "lat": 48.74907495,
+      "lon": 17.57215275,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/895022680",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|myjava|tesco myjava mdc|viestova 5",
+        "lidl|myjava|lidl myjava|viestova 1300",
+        "omv emotion|myjava|myjava viestova|viestova"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/911751822",
+      "name": "OC Avenue",
+      "lat": 48.930559349999996,
+      "lon": 21.909216800000003,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/911751822",
+      "website": "https://ocavenue.sk",
+      "nearbySites": [
+        "ejoin go|humenné|ejoin oc avenue humenné|štefánikova 16",
+        "zse drive|humenné|zse he kaufland humenné|štefánikova 5684/50"
+      ],
+      "mappedCategories": [
+        "food",
+        "gym"
+      ]
+    },
+    {
+      "id": "osm:way/934982017",
+      "name": "LipaPark",
+      "lat": 48.0503255,
+      "lon": 18.6555778,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/934982017",
+      "website": "https://www.lipapark.sk/prevadzka-zeliezovce/",
+      "nearbySites": [
+        "ejoin go|želiezovce|ejoin lipa park želiezovce|mierová 1990/43a",
+        "lidl|želiezovce|lidl želiezovce|mierová"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/93919648",
+      "name": "ZOC MAX",
+      "lat": 48.9984896,
+      "lon": 21.27084115,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/93919648",
+      "website": "https://www.ncmax.sk/presov",
+      "nearbySites": [
+        "zse drive|prešov|zse po mcdonald's sekčov|vihorlatská 13591/2b"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:way/93919720",
+      "name": "OC Opál",
+      "lat": 48.98648395,
+      "lon": 21.2654965,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/93919720",
+      "website": "",
+      "nearbySites": [
+        "zse drive|prešov|zse po kaufland sekčov|arm. gen. svobodu 23"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "gym",
+        "playground",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/93956191",
+      "name": "Dom Farieb",
+      "lat": 49.0092568,
+      "lon": 21.22157575,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/93956191",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|prešov|tesco prešov vukov|volgogradská 7/a",
+        "shell recharge|prešov|prešov volgogradská|volgogradská 4779/7"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/941908747",
+      "name": "OSC Ramita",
+      "lat": 49.2208469,
+      "lon": 18.7468264,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/941908747",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|žilina|ejoin oc makyta žilina|1. mája",
+        "martel sminn, s. r. o.|žilina|sminn · žilina|žilina, žilinský kraj"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:way/94581181",
+      "name": "Obchodné centrum PSO",
+      "lat": 48.9888513,
+      "lon": 22.15401885,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/94581181",
+      "website": "",
+      "nearbySites": [
+        "lidl|snina|lidl snina|komenského"
+      ],
+      "mappedCategories": [
+        "food"
+      ]
+    },
+    {
+      "id": "osm:way/971541457",
+      "name": "OC Piritov",
+      "lat": 47.99853235,
+      "lon": 18.155975249999997,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/971541457",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|nové zámky|tesco nové zámky mdc|nitrianska cesta 111"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:node/11888565778",
+      "name": "Minicentrum Kero",
+      "lat": 48.6598635,
+      "lon": 20.5325101,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/54368535",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|rožňava|tesco rožňava|krásnohorská 3894/5",
+        "lidl|rožňava|lidl rožňava šafárikova|šafárikova 50",
+        "zse drive|rožňava|zse rv oc kocka rožňava|rožňava, 163 kósu - schoppera"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "osm:node/12303087949",
+      "name": "Aupark",
+      "lat": 48.588278,
+      "lon": 17.8328416,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/58419932",
+      "website": "https://www.auparkpiestany.sk/",
+      "nearbySites": [
+        "greenway slovensko|piešťany|aupark piešťany|nitrianska 18"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "food",
+        "playground",
+        "shopping",
+        "wc"
+      ]
+    },
+    {
+      "id": "osm:node/13074454171",
+      "name": "MODOM",
+      "lat": 49.0780434,
+      "lon": 19.6328082,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1582356424",
+      "website": "",
+      "nearbySites": [
+        "lidl|liptovský mikuláš|lidl liptovský mikuláš nová|nová 4230/1"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "osm:node/13711226031",
+      "name": "A1 - Nákupné centrum",
+      "lat": 49.0561098,
+      "lon": 20.1987993,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/208982030",
+      "website": "",
+      "nearbySites": [
+        "lidl|svit|lidl svit|mieru 954/179"
+      ],
+      "mappedCategories": [
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:node/14364886303",
+      "name": "OC Klokan",
+      "lat": 48.686447,
+      "lon": 17.3660749,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1471873409",
+      "website": "https://oc-klokan.sk/senica/",
+      "nearbySites": [
+        "greenway slovensko|senica|rp senica|obchodná 7",
+        "greenway slovensko|senica|tesco senica mdc|sotinská 1586/35",
+        "zse drive|senica|zse se kaufland senica|obchodná ulica 3",
+        "zse drive|senica|zse se oc klokan senica|obchodná 3691/1"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "osm:node/1470876970",
+      "name": "Galéria Luxor",
+      "lat": 48.143783,
+      "lon": 17.1137245,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/74739928",
+      "website": "",
+      "nearbySites": [
+        "zse drive|bratislava|zse ba dunajska|dunajská 2"
+      ],
+      "mappedCategories": [
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:node/1701709193",
+      "name": "Obchodné centrum Sitno",
+      "lat": 48.4502253,
+      "lon": 18.9112239,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/60875028",
+      "website": "",
+      "nearbySites": [
+        "lidl|banská štiavnica|lidl banská štiavnica kolpašská|kolpašská 2754"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "osm:node/2600127239",
+      "name": "Obchodný dom Aso",
+      "lat": 48.3763374,
+      "lon": 17.586436,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/164481138",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|trnava|zámočnícka|zámočnícka"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:node/2615297350",
+      "name": "OC Neo Zona",
+      "lat": 48.9475878,
+      "lon": 20.5509094,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/247501530",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|spišská nová ves|ejoin oc neo zóna spišská nová ves|medza 3460/14",
+        "greenway slovensko|spišská nová ves|tesco spišská nová ves|medza 15"
+      ],
+      "mappedCategories": [
+        "coffee",
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:node/4061893170",
+      "name": "Kinekus",
+      "lat": 49.0682208,
+      "lon": 19.310054,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/73310384",
+      "website": "",
+      "nearbySites": [
+        "shell recharge|ružomberok|ružomberok bystrická|bystrická cesta 55a"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "osm:node/4888281803",
+      "name": "Obchodný dom VEREX",
+      "lat": 49.0833286,
+      "lon": 19.3034613,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/73309898",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|ružomberok|centrum – denný stacionár|centrum – denný stacionár",
+        "ejoin go|ružomberok|námestie a. hlinku (ac)|námestie a. hlinku (ac)",
+        "ejoin go|ružomberok|námestie a. hlinku (dc)|námestie a. hlinku (dc)"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:node/5773295462",
+      "name": "Nákupné centrum",
+      "lat": 49.085949,
+      "lon": 19.6116971,
+      "geometryStatus": "missing_footprint",
+      "geometryUrl": "https://download.geofabrik.de/europe/slovakia-latest.osm.pbf",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|liptovský mikuláš|oc central liptovský mikuláš|námestie mieru 1"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "osm:node/7911459539",
+      "name": "OC Opál",
+      "lat": 48.986942,
+      "lon": 21.2655473,
+      "geometryStatus": "missing_footprint",
+      "geometryUrl": "https://download.geofabrik.de/europe/slovakia-latest.osm.pbf",
+      "website": "",
+      "nearbySites": [
+        "zse drive|prešov|zse po kaufland sekčov|arm. gen. svobodu 23"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "osm:node/8810347212",
+      "name": "Olympia",
+      "lat": 48.9958068,
+      "lon": 21.2433373,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/82142705",
+      "website": "",
+      "nearbySites": [
+        "ejoin go|prešov|ejoin oc novum prešov|námestie legionárov"
+      ],
+      "mappedCategories": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "osm:node/921238642",
+      "name": "OD Centrum",
+      "lat": 49.213951,
+      "lon": 19.2977468,
+      "geometryStatus": "mapped_footprint",
+      "geometryUrl": "https://www.openstreetmap.org/way/1418316857",
+      "website": "",
+      "nearbySites": [
+        "greenway slovensko|dolný kubín|tesco dolný kubín mdc|aleja slobody 2686",
+        "lidl|dolný kubín|lidl dolný kubín|aleja slobody 2925/13b",
+        "zse drive|dolný kubín|zse dk kaufland dolný kubín|aleja slobody 15/3057"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:beb13439-4d89-4e0d-aa42-614d80d7e7bd",
+      "name": "Family Center",
+      "lat": 47.764852005299,
+      "lon": 18.098063672322,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|komárno|tesco komárno mdc|bratislavská cesta 4018",
+        "lidl|komárno|lidl komárno, a.jedlíka|á. jedlíka 5327",
+        "zse drive|komárno|zse kn kaufland komárno|hadovská cesta 3913"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:d62298d7-2af5-4860-87f0-13bd311d423f",
+      "name": "OC Lodiar",
+      "lat": 47.7607642,
+      "lon": 18.12049766,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "zse drive|komárno|zse kn oc klokan komárno ii.|eötvösa 23"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:d89e741c-d691-4d0f-bd07-29a0c674aed4",
+      "name": "Komárno Shopping Center",
+      "lat": 47.76062655,
+      "lon": 18.12655563,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|komárno|nám. m. r. štefánika|nám. m. r. štefánika",
+        "omv emotion|komárno|omv emotion billa mederčská 4335 komárno|mederčská 4335"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:673e025e-5229-4b4a-91f4-489a891a72a4",
+      "name": "Aquario Shopping Center",
+      "lat": 48.0004661861846,
+      "lon": 18.15466133592141,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|nové zámky|tesco nové zámky mdc|nitrianska cesta 111"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:ba446b66-0349-4df5-8765-6532546b9624",
+      "name": "Family Center Dunajská Streda",
+      "lat": 47.99709989,
+      "lon": 17.62891829,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "zse drive|dunajská streda|zse ds kaufland dunajská streda|galantská cesta 4749/7",
+        "zse drive|dunajská streda|zse ds mcdonald's|galantská cesta 12"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:a22d7968-f019-485b-a86f-c97ceaef70e2",
+      "name": "OC Danubia",
+      "lat": 48.10732834796839,
+      "lon": 17.094637446630884,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|bratislava|tesco bratislava – petržalka|panónska cesta 25",
+        "zse drive|bratislava|zse ba mcdonald's petržalka|panónska cesta 3496"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:a3b0ba63-27ec-4640-80c7-3d1d5aca7e8d",
+      "name": "OC Galéria Petržalka",
+      "lat": 48.1095447,
+      "lon": 17.09773687,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|bratislava|tesco bratislava – petržalka|panónska cesta 25",
+        "zse drive|bratislava|zse ba mcdonald's petržalka|panónska cesta 3496",
+        "zse drive|bratislava|zse ba petržalská tržnica bratská|bratská 3"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:02f4539a-af2c-4bb9-bea3-7a08f94a245c",
+      "name": "Petržalská tržnica",
+      "lat": 48.11120903,
+      "lon": 17.09979468,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "lidl|bratislava|lidl bratislava jirásková|jiráskova 3637",
+        "zse drive|bratislava|zse ba petržalská tržnica bratská|bratská 3"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:9b1ea2ba-ac16-455d-b7ee-83e7668dba92",
+      "name": "Vienna Gate galéria",
+      "lat": 48.12191610491146,
+      "lon": 17.097843783139243,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|bratislava|žst petržalka|kopčianska 1"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:cc41cdc9-c447-493b-bb54-09a61fc5fd5a",
+      "name": "Pasáž Blumentál",
+      "lat": 48.156986,
+      "lon": 17.118746,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "zse drive|bratislava|zse ba mýtna|mýtna 48",
+        "zse drive|bratislava|zse ba rezident stein krížna|blumentálska 2727/19",
+        "zse drive|bratislava|zse ba stu vazovova|vazovova 2757/5"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:8c12d1ff-a95f-4005-9729-f1a6a71e9ebc",
+      "name": "Eurovea Shopping mall Slovakia",
+      "lat": 48.14009391402042,
+      "lon": 17.123422754091834,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "zse drive|bratislava|zse ba oc eurovea -2pp|pribinova 8",
+        "zse drive|bratislava|zse ba oc eurovea [-3 floor row 65]|pribinova 8",
+        "zse drive|bratislava|zse ba oc eurovea [-3 floor, row 65] |pribinova 8",
+        "zse drive|bratislava|zse ba oc eurovea [-3 floor, row 66] |pribinova 8"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:9649726e-3f73-4e21-b8e3-3e9d20928192",
+      "name": "Bratislava City Centre",
+      "lat": 48.1444964,
+      "lon": 17.117788633333,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "zse drive|bratislava|zse ba dunajska|dunajská 2"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:43c25982-5c54-4e7b-a724-961000d38234",
+      "name": "City Gate",
+      "lat": 48.14392583,
+      "lon": 17.11269808,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "zse drive|bratislava|zse ba dunajska|dunajská 2"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:c1cadc02-87c8-4504-8064-9228af59ffc8",
+      "name": "OC Central Bratislava",
+      "lat": 48.1690639,
+      "lon": 17.1361322,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "zse drive|bratislava|zse ba miestny úrad junácka|junácka 1"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:c61ab49c-86ec-4e18-8d39-da78f8964b5d",
+      "name": "OC Central Bratislava",
+      "lat": 48.1727883,
+      "lon": 17.1439063,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "omv emotion|bratislava|bratislava vajnorská|vajnorská"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:263d09ac-d35c-4314-9d7d-5d7a14c4fcac",
+      "name": "GrandOptical Bratislava - Avion shopping park",
+      "lat": 48.1668104,
+      "lon": 17.1797242,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "elmark plus s.r.o.|bratislava-ružinov|elmark plus · bratislava-ružinov|bratislava-ružinov, bratislavský kraj",
+        "greenway slovensko|bratislava|avion #1 bratislava|ivanská cesta 16.",
+        "greenway slovensko|bratislava|avion #3 bratislava|ivanská cesta 14",
+        "tesla supercharger|bratislava|bratislava, slovakia - ivanská cesta|14 ivanská cesta"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:74416e1b-7bea-464e-8d8d-d666b181fdfe",
+      "name": "Golden City",
+      "lat": 48.186573348211,
+      "lon": 17.165045143191,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "seak, s. r. o.|bratislava|brs stará vajnorská sklady|stará vajnorská"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:6b7d40e2-65c0-46b5-901b-7069af36d95b",
+      "name": "OC SADY",
+      "lat": 48.1869,
+      "lon": 17.72697,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|galanta|tesco galanta|drevená 762/2"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:ede548c0-cda5-42b0-a30d-4a4f28336e9c",
+      "name": "Centrum MONAR",
+      "lat": 48.234107798382006,
+      "lon": 17.250164658118102,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "zse drive|chorvátsky grob|zse sc biedronka chorvatsky grob|-"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:70cd998a-27c1-430d-a0d9-735dcdb86460",
+      "name": "OC Monar",
+      "lat": 48.23401239,
+      "lon": 17.24979288,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "zse drive|chorvátsky grob|zse sc biedronka chorvatsky grob|-"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:5b789c92-dec0-45ce-b41f-a06aac738a0d",
+      "name": "ULIČKA",
+      "lat": 48.28652389,
+      "lon": 17.26910446,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "mesto pezinok|pezinok|pezinok meisslova|meisslova 7 902 01",
+        "mesto pezinok|pezinok|pezinok za hradbami|za hradbami 1 902 01"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:1e1ec4cc-400e-474e-9cb9-5f767c76b2bc",
+      "name": "OC Plus",
+      "lat": 48.2868533,
+      "lon": 17.26875204,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "mesto pezinok|pezinok|pezinok meisslova|meisslova 7 902 01",
+        "mesto pezinok|pezinok|pezinok za hradbami|za hradbami 1 902 01"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:6e5cd617-390f-49ef-b594-7bc502dd8c1f",
+      "name": "BOZIN Shopping",
+      "lat": 48.29066337,
+      "lon": 17.27915497,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|pezinok|bozin shopping pezinok mdc|šenkvická cesta 12",
+        "zse drive|pezinok|zse pk oc storia pezinok|šenkvická 12e"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:948b2c07-4399-4f6d-ac72-37f744d390b8",
+      "name": "OC Malavia",
+      "lat": 48.43314598,
+      "lon": 17.02881875,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|malacky|tesco malacky|pezinská 35a",
+        "zse drive|malacky|zse ma oc malavia malacky|pezinská 11/a"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:68d091f4-edee-43a8-9348-388b9bbc8215",
+      "name": "OD Jednota",
+      "lat": 48.3772857864131,
+      "lon": 17.587284799838645,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|trnava|zámočnícka|zámočnícka"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:d8329ceb-02e0-4df9-8c0f-e6f7c71ebdfc",
+      "name": "City Park Trnava",
+      "lat": 48.38558019,
+      "lon": 17.57142893,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|trnava|andreja kubinu|andreja kubinu",
+        "zse drive|trnava|zse tt kaufland trnava trstinska|trstínska cesta 9313/2"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:ef4f666d-0a1c-4430-acc8-2cdc422386df",
+      "name": "Hodinárstvo EMILI s.r.o.",
+      "lat": 48.387241,
+      "lon": 17.6005537,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|trnava|ejoin arkadia trnava|veterná 40/a",
+        "ejoin go|trnava|poštová|poštová",
+        "greenway slovensko|trnava|tesco trnava|veterná 40",
+        "omv emotion|trnava|trnava veterná|veterná"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:744ce373-56f7-4582-bb24-9e8fc3733811",
+      "name": "TMT - The MALL Trnava",
+      "lat": 48.36693933,
+      "lon": 17.61301415,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|trnava|ejoin the mall trnava|nová 8679/6b",
+        "zse drive|trnava|zse tt kaufland trnava nová|nová 8674/ 6a"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:5f44e74a-0b45-4bf5-ad4c-d53355fe4a66",
+      "name": "Nákupné centrum Branč",
+      "lat": 48.68043127437332,
+      "lon": 17.366865672908354,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "lidl|senica|lidl senica továrenská|továrenská 1564/60"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:07b2aef0-edf2-4904-baf7-4faf3c1fdd3b",
+      "name": "Family Centrum",
+      "lat": 48.686373017003,
+      "lon": 17.362959919117,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|senica|rp senica|obchodná 7",
+        "zse drive|senica|zse se kaufland senica|obchodná ulica 3",
+        "zse drive|senica|zse se oc klokan senica|obchodná 3691/1"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:b7397913-cc03-4b00-8c03-a525eb28ec16",
+      "name": "NC MAX Skalica",
+      "lat": 48.83951473,
+      "lon": 17.21775555,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|skalica|ejoin op centrum skalica|mallého 2603/57",
+        "greenway slovensko|skalica|tesco skalica mdc|mallého 53",
+        "zse drive|skalica|zse si kaufland skalica|mallého 59"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:bd51a03b-b508-4b91-9bca-76f9933ea4f7",
+      "name": "RGB Javorina",
+      "lat": 48.743012,
+      "lon": 17.839467,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|nové mesto nad váhom|tesco nové mesto nad váhom|trenčianska 2492/68"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:0461d9e7-01cb-43bb-88ac-7277331682e4",
+      "name": "CITY PARK Trenčín",
+      "lat": 48.89278735,
+      "lon": 18.05734296,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|trenčín|city park merina trenčín mdc|gen. m.r. štefánika -",
+        "zse drive|trencin|zse tn kaufland trencin pod sokolice|gen. m. r. štefánika 7885",
+        "zse drive|trenčín|zse tn mcdonald's pod sokolice|gen. m. r. štefánika 19",
+        "zse drive|trenčín|zse tn oc max m.r.štefánika|gen. m.r. štefánika 426"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:adf68b99-d738-4393-9424-a4cda3fababb",
+      "name": "kukoAtelier",
+      "lat": 48.38597567,
+      "lon": 18.3881893,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|zlaté moravce|tesco zlaté moravce|hviezdoslavova 3"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:58679d1f-3768-4f36-a1d9-1ffe614889e8",
+      "name": "Business Center MIKADO",
+      "lat": 48.55475529,
+      "lon": 18.17409656,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "zse drive|topoľčany|zse to kaufland topolčany|streďanská 4598/ 25a"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:23370384-9aba-4eb2-b201-b627e0a1e312",
+      "name": "OC JUH Topoľčany",
+      "lat": 48.55352,
+      "lon": 18.17714,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "zse drive|topoľčany|zse to kaufland topolčany|streďanská 4598/ 25a"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:3e69df92-80de-4b10-8dd0-ba070eaf3015",
+      "name": "KOCKA - Obchodné centrum",
+      "lat": 48.57841873168945,
+      "lon": 19.10597038269043,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "omv emotion|zvolen|omv emotion billa pražská 7880 zvolen|pražská 7880"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:b371efd0-52ad-4f41-b467-b9f0ba49afc4",
+      "name": "Hypermarket Detva",
+      "lat": 48.5430351948775,
+      "lon": 19.400813085286213,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|detva|ejoin lipa park detva|štúrova 3428/92",
+        "greenway slovensko|detva|tesco detva ac|štúrova 3216",
+        "zse drive|detva|zse dt lipa park detva|štúrova 3428/92"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:4c36ac1c-5e3d-490a-8082-412de9f0188b",
+      "name": "OC Dužina",
+      "lat": 48.45018700130608,
+      "lon": 18.90921486672602,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "lidl|banská štiavnica|lidl banská štiavnica kolpašská|kolpašská 2754"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:247789ce-459e-4c37-b04c-b2d52a79d6c3",
+      "name": "Galéria Lučenec",
+      "lat": 48.33076812,
+      "lon": 19.66146509,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|lučenec|oc galéria lučenec|námestie republiky 32",
+        "zse drive|lucenec|zse lc od prior|od prior"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:7ed1d15b-0400-41e7-8c71-13d2e841494a",
+      "name": "Tesco Hypermarket",
+      "lat": 48.336630915469,
+      "lon": 19.65969877999,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|lučenec|tesco lučenec|ľudmily podjavorinskej 5364"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:e8a08ca4-464a-4d75-ab81-98d1a50c5edb",
+      "name": "Oc korzo Prievidza",
+      "lat": 48.779944,
+      "lon": 18.609218,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|prievidza|oc korzo prievidza|nábrežná 1913",
+        "greenway slovensko|prievidza|tesco prievidza mdc|nábrežná 7"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:047a2333-5e69-4b24-a600-1d3571807520",
+      "name": "Prior Banská Bystrica",
+      "lat": 48.73892549803622,
+      "lon": 19.153905824413247,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "zse drive|banská bystrica|zse bb kooperativa|námestie slobody 9"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:272d9d42-f27a-41c9-aa50-5ffe9646b6f6",
+      "name": "Terminal Vlak-Bus-Shopping",
+      "lat": 48.73481,
+      "lon": 19.15851,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "zse drive|banská bystrica|zse bb oc terminál|29. augusta 6189/37"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:01d299fd-e08a-4623-9bec-a86a88cf20e9",
+      "name": "Europa Shopping Center",
+      "lat": 48.73031346,
+      "lon": 19.13679682,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|banská bystrica|europa sc banská bystrica #1 (vonkajšie parkovisko)|na troskách 25",
+        "greenway slovensko|banská bystrica|europa sc banská bystrica #2 (vnútorné parkovisko)|na troskách 25",
+        "zse drive|banská bystrica|zse drivex bb oc europa|na troskách 25"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:dbe2317d-23c0-4ceb-9887-f0c31c597111",
+      "name": "FUN SHOP Europa shoping center BB",
+      "lat": 48.7313527,
+      "lon": 19.1374744,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|banská bystrica|europa sc banská bystrica #1 (vonkajšie parkovisko)|na troskách 25",
+        "greenway slovensko|banská bystrica|europa sc banská bystrica #2 (vnútorné parkovisko)|na troskách 25",
+        "zse drive|banská bystrica|zse drivex bb oc europa|na troskách 25"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:9f8ab5bb-1a91-4b30-8e1c-7b7dc7a85bab",
+      "name": "T. MAXx shop",
+      "lat": 48.93719676,
+      "lon": 18.14667383,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|nová dubnica|ejoin dubno eat & sleep|petra jilemnického 789"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:9636f7b7-e06b-4f7e-ae33-b42fc75b4321",
+      "name": "OC Máj",
+      "lat": 48.960339137792914,
+      "lon": 18.173257732447052,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|dubnica nad váhom|ejoin oc astra dubnica|námestie matice slovenskej 4261/21",
+        "lidl|dubnica nad váhom|lidl dubnica nad váhom pod hájom|pod hájom 200"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:010c3e7c-423f-4e86-8372-ca178c1a8269",
+      "name": "S1 Center",
+      "lat": 48.80781454,
+      "lon": 19.63020958,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|brezno|fraňa kráľa|fraňa kráľa",
+        "greenway slovensko|brezno|tesco brezno|československej armády 59",
+        "lidl|brezno|lidl brezno|československej armády 68"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:c8022dbb-d962-47df-8d80-01f9d31dfbd9",
+      "name": "POINT",
+      "lat": 48.806919989087,
+      "lon": 19.639563560486,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|brezno|fučikova|fučikova",
+        "ejoin go|brezno|hradby – ebg|hradby – ebg",
+        "ejoin go|brezno|nám. gen. m. r. štefánika 3|nám. gen. m. r. štefánika 3"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:788613fa-8ffa-4665-892c-bdae2846c345",
+      "name": "OC Madaras",
+      "lat": 48.93576773,
+      "lon": 20.5749581,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|spišská nová ves|ejoin oc madaras špišská n. ves|mlynská 39"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:6a53bf5b-d2ee-4f42-88c9-aca82210f10a",
+      "name": "Retail Park Ľubotice",
+      "lat": 49.01300189,
+      "lon": 21.25850234,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|ľubotice|ejoin oc accept ľubotice|bardejovská",
+        "lidl|ľubotice|lidl prešov, bardejovská|bardejovská 1",
+        "zse drive|presov|zse po kaufland presov lubotice|bardejovská 7334/1a"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:b91e3417-8691-4b79-989d-114651257b4f",
+      "name": "Nákupný park",
+      "lat": 48.92841577,
+      "lon": 21.9099527,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|humenné|ejoin oc avenue humenné|štefánikova 16",
+        "zse drive|humenné|zse he kaufland humenné|štefánikova 5684/50"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:19a06f99-e25c-4473-93e8-107c5820bbc2",
+      "name": "Triáda",
+      "lat": 48.93090737,
+      "lon": 21.91306787,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|humenné|ejoin oc avenue humenné|štefánikova 16"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:7ed404b9-ec56-46a0-a89d-10feee7d4ba0",
+      "name": "M park",
+      "lat": 49.1155889,
+      "lon": 18.44491717,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "mesto považská bystrica|považská bystrica|považská bystrica - msu|centrum 2 01701"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:29063299-42a3-4df9-ad09-80658bfd47f0",
+      "name": "OC Klokan Bytča",
+      "lat": 49.22173155,
+      "lon": 18.56696464,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "zse drive|bytča|zse by oc klokan bytča|hlavná 2025"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:deee240f-64b7-4bf7-aa40-6f29f987a379",
+      "name": "Living Center",
+      "lat": 49.19544663,
+      "lon": 18.74056847,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "zse drive|žilina|zse za metro|prielohy 1, 010 07 žilina-solinky"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:cded0e44-60f8-44e5-b9dc-021e5870b8cc",
+      "name": "GrandOptical Žilina - Aupark",
+      "lat": 49.2204067,
+      "lon": 18.7400611,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|žilina|aupark žilina|veľká okružná 59"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:28851e4e-d98a-42f1-b3ea-7b2296b3fc0c",
+      "name": "Campo di Martin",
+      "lat": 49.08849496,
+      "lon": 18.93255745,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "lidl|martin|lidl martin dúbravca|dúbravca 12101/3b",
+        "zse drive|martin|zse mt kaufland košúty|dúbravca 10643/3a",
+        "zse drive|martin|zse mt mcdonald's|jilemnického 10810"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:35264ffc-1bff-45bc-9562-a536c4fe5f06",
+      "name": "Galéria",
+      "lat": 49.06171824,
+      "lon": 18.92028509,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|martin|tržnica martin|francisciho 1",
+        "zse drive|martin|zse mt oc galéria martin|námestie snp 11376/2"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:e9659417-ed80-4096-be8d-923aa81564e4",
+      "name": "RGB Liptov",
+      "lat": 49.07745277,
+      "lon": 19.60435597,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|liptovský mikuláš|ejoin retail park liptovský mikuláš|kamenné pole 4704/11",
+        "zse drive|liptovský mikuláš|zse lm mcdonald's|kamenné pole 4552/4"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:e82ce86f-d482-4b6f-9a60-51697d648c4e",
+      "name": "Obchodný dom Prior",
+      "lat": 49.08581,
+      "lon": 19.6101,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|liptovský mikuláš|oc central liptovský mikuláš|námestie mieru 1"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:44ff81dc-71fc-4130-bbfc-d41848c8473a",
+      "name": "Drinks",
+      "lat": 49.30259332,
+      "lon": 20.68670379,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "lidl|stará ľubovňa|lidl stará ľubovňa|popradská 68",
+        "zse drive|stará ľubovňa|zse sl kaufland stará ľubovňa|popradská 1777/71"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:c7a73c2a-54b3-49da-8459-4c8ce9f88d05",
+      "name": "Nákupné centrum Tatry",
+      "lat": 49.05956680500646,
+      "lon": 20.264405778734456,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "ejoin go|poprad|ejoin lipa park poprad|svitská cesta 5035/5",
+        "greenway slovensko|poprad - západ|tesco poprad|teplická cesta 3",
+        "mol plugee / slovnaft|poprad|slovnaft poprad predné hony|svitská cesta, 3634/2"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:c7b5b788-e50b-4c64-8c0f-2fdee460486f",
+      "name": "Supernova Max Poprad",
+      "lat": 49.048711,
+      "lon": 20.2905688,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|poprad|max poprad|dlhé hony 1",
+        "lidl|poprad|lidl poprad moyzesova|moyzesova 2",
+        "phillip a.s.|poprad|ad mr. box|dlhé hony 0 058 01",
+        "phillip a.s.|poprad|poprad dlhé hony|dlhé hony 5734/15 058 01"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:0e472169-9657-4762-bb2b-425bc1bcb3ca",
+      "name": "Fórum Poprad",
+      "lat": 49.049036961542,
+      "lon": 20.297650219698,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "lidl|poprad|lidl poprad moyzesova|moyzesova 2"
+      ],
+      "mappedCategories": []
+    },
+    {
+      "id": "overture:73d54a0f-c001-4f29-ab46-eb1f1b08cfe6",
+      "name": "INŠTALCentrum",
+      "lat": 49.40606026,
+      "lon": 18.62984313,
+      "geometryStatus": "unmatched_overture_point",
+      "nearbySites": [
+        "greenway slovensko|turzovka|tesco turzovka|r. jašíka 555 555",
+        "lidl|turzovka|lidl turzovka|r. jašíka"
+      ],
+      "mappedCategories": []
+    }
+  ],
+  "sitesWithoutRecords": [
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "agevolt|humenné|relax pod lipou|dubová 2067 06601",
+      "address": "Dubová 2067 06601",
+      "city": "Humenné",
+      "approximate": false,
+      "name": "Relax Pod lipou",
+      "dcPowers": [],
+      "lon": 21.887605,
+      "operator": "AgeVolt",
+      "lat": 48.940252
+    },
+    {
+      "acPowers": [
+        11
+      ],
+      "siteKey": "antik telecom s.r.o.|trebišov|trebišov ternavská #1|ternavská, 075 01, trebišov, slovakia",
+      "address": "Ternavská, 075 01, Trebišov, Slovakia",
+      "city": "Trebišov",
+      "approximate": false,
+      "name": "Trebišov Ternavská #1",
+      "dcPowers": [],
+      "lon": 21.722160870169432,
+      "operator": "ANTIK Telecom s.r.o.",
+      "lat": 48.634540761259984
+    },
+    {
+      "acPowers": [
+        11
+      ],
+      "siteKey": "antik telecom s.r.o.|trebišov|trebišov ternavská #2|ternavská, 075 01, trebišov, slovakia",
+      "address": "Ternavská, 075 01, Trebišov, Slovakia",
+      "city": "Trebišov",
+      "approximate": false,
+      "name": "Trebišov Ternavská #2",
+      "dcPowers": [],
+      "lon": 21.722146,
+      "operator": "ANTIK Telecom s.r.o.",
+      "lat": 48.634578
+    },
+    {
+      "acPowers": [
+        11
+      ],
+      "siteKey": "antik telecom s.r.o.|trebišov|trebišov ternavská #3|ternavská, 075 01, trebišov, slovakia",
+      "address": "Ternavská, 075 01, Trebišov, Slovakia",
+      "city": "Trebišov",
+      "approximate": false,
+      "name": "Trebišov Ternavská #3",
+      "dcPowers": [],
+      "lon": 21.722126,
+      "operator": "ANTIK Telecom s.r.o.",
+      "lat": 48.634642
+    },
+    {
+      "acPowers": [
+        11
+      ],
+      "siteKey": "companyestate, a.s.|jablonové|jablonové nová budova|jablonové 1 90054",
+      "address": "Jablonové 1 90054",
+      "city": "Jablonové",
+      "approximate": false,
+      "name": "Jablonové nová budova",
+      "dcPowers": [],
+      "lon": 17.087831,
+      "operator": "CompanyEstate, a.s.",
+      "lat": 48.350267
+    },
+    {
+      "acPowers": [
+        11
+      ],
+      "siteKey": "companyestate, a.s.|jablonové|seniorville|jablonové 439 90054",
+      "address": "Jablonové 439 90054",
+      "city": "Jablonové",
+      "approximate": false,
+      "name": "Seniorville",
+      "dcPowers": [],
+      "lon": 17.094456,
+      "operator": "CompanyEstate, a.s.",
+      "lat": 48.350448
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "ejoin go|hosťová|oú hosťová|hosťová 120",
+      "address": "Hosťová 120",
+      "city": "Hosťová",
+      "approximate": false,
+      "name": "OÚ Hosťová",
+      "dcPowers": [],
+      "lon": 18.20722,
+      "operator": "ejoin GO",
+      "lat": 48.338986
+    },
+    {
+      "acPowers": [],
+      "siteKey": "ejoin go|hybe|hub - d1 hybe - sever|d1, 032 31 hybe",
+      "address": "D1, 032 31 Hybe",
+      "city": "Hybe",
+      "approximate": false,
+      "name": "HUB - D1 Hybe - Sever",
+      "dcPowers": [
+        480
+      ],
+      "lon": 19.827919,
+      "operator": "ejoin GO",
+      "lat": 49.058113
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "ejoin go|rudňany|rudňany|rudňany 324",
+      "address": "Rudňany 324",
+      "city": "Rudňany",
+      "approximate": false,
+      "name": "Rudňany",
+      "dcPowers": [],
+      "lon": 20.684873,
+      "operator": "ejoin GO",
+      "lat": 48.878785
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "greenway slovensko|bratislava|nesto ac bratislava|pri vojenskom cintoríne /",
+      "address": "Pri Vojenskom Cintoríne /",
+      "city": "Bratislava",
+      "approximate": false,
+      "name": "Nesto AC Bratislava",
+      "dcPowers": [],
+      "lon": 17.0845265,
+      "operator": "GreenWay Slovensko",
+      "lat": 48.1045682
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "greenway slovensko|košťany nad turcom|škoda showroom - seco autotrans|košťany nad turcom 326",
+      "address": "Košťany nad Turcom 326",
+      "city": "Košťany nad Turcom",
+      "approximate": false,
+      "name": "Škoda showroom - SECO AUTOTRANS",
+      "dcPowers": [
+        150
+      ],
+      "lon": 18.908471,
+      "operator": "GreenWay Slovensko",
+      "lat": 49.034277
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "greenway slovensko|kútniky|reylon kutniky mdc|töböréte 0",
+      "address": "Töböréte 0",
+      "city": "Kútniky",
+      "approximate": false,
+      "name": "Reylon Kutniky MDC",
+      "dcPowers": [
+        150
+      ],
+      "lon": 17.664304,
+      "operator": "GreenWay Slovensko",
+      "lat": 47.975056
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "greenway slovensko|orechová potôň|karting orechová potôň|orechová potôň 800",
+      "address": "Orechová Potôň 800",
+      "city": "Orechová Potôň",
+      "approximate": false,
+      "name": "Karting Orechová Potôň",
+      "dcPowers": [],
+      "lon": 17.567318,
+      "operator": "GreenWay Slovensko",
+      "lat": 48.049273
+    },
+    {
+      "acPowers": [],
+      "siteKey": "greenway slovensko|ružomberok|todos/omv ružomberok|tatranská cesta 60",
+      "address": "Tatranská cesta 60",
+      "city": "Ružomberok",
+      "approximate": false,
+      "name": "Todos/OMV Ružomberok",
+      "dcPowers": [
+        50
+      ],
+      "lon": 19.3323797,
+      "operator": "GreenWay Slovensko",
+      "lat": 49.0779011
+    },
+    {
+      "acPowers": [],
+      "siteKey": "greenway slovensko|tupá|dalioil tupá mdc|tupá 66",
+      "address": "Tupá 66",
+      "city": "Tupá",
+      "approximate": false,
+      "name": "Dalioil Tupá MDC",
+      "dcPowers": [
+        300
+      ],
+      "lon": 18.881461,
+      "operator": "GreenWay Slovensko",
+      "lat": 48.111407
+    },
+    {
+      "acPowers": [],
+      "siteKey": "greenway slovensko|žilina|scania dolný hričov tir|majora antona matúška 513",
+      "address": "Majora Antona Matúška 513",
+      "city": "Žilina",
+      "approximate": false,
+      "name": "Scania Dolný Hričov TIR",
+      "dcPowers": [
+        400
+      ],
+      "lon": 18.609768,
+      "operator": "GreenWay Slovensko",
+      "lat": 49.2271069
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "lidl|zvolen|lidl zvolen, t.g. masaryka|t. g. masaryka 8761",
+      "address": "T. G. Masaryka 8761",
+      "city": "Zvolen",
+      "approximate": false,
+      "name": "Lidl Zvolen, T.G. Masaryka",
+      "dcPowers": [],
+      "lon": 19.1035,
+      "operator": "Lidl",
+      "lat": 48.57223
+    },
+    {
+      "acPowers": [],
+      "siteKey": "omv emotion|ivanka pri dunaji|ivanka pri dunaji senecká cesta|senecká cesta",
+      "address": "Senecká cesta",
+      "city": "Ivanka pri Dunaji",
+      "approximate": false,
+      "name": "Ivanka pri Dunaji Senecká cesta",
+      "dcPowers": [
+        150
+      ],
+      "lon": 17.2256,
+      "operator": "OMV eMotion",
+      "lat": 48.1912
+    },
+    {
+      "acPowers": [],
+      "siteKey": "omv emotion|pezinok|pezinok viničianska cesta|viničianska cesta",
+      "address": "Viničianska cesta",
+      "city": "Pezinok",
+      "approximate": false,
+      "name": "Pezinok Viničianska cesta",
+      "dcPowers": [
+        150
+      ],
+      "lon": 17.2922572,
+      "operator": "OMV eMotion",
+      "lat": 48.2820065
+    },
+    {
+      "acPowers": [
+        11
+      ],
+      "siteKey": "phillip a.s.|dúbravy|pps group – dúbravy|dúbravy 0 96212",
+      "address": "Dúbravy 0 96212",
+      "city": "Dúbravy",
+      "approximate": false,
+      "name": "PPS Group – Dúbravy",
+      "dcPowers": [],
+      "lon": 19.36773,
+      "operator": "Phillip a.s.",
+      "lat": 48.559633
+    },
+    {
+      "acPowers": [
+        11
+      ],
+      "siteKey": "phillip a.s.|gánovce|rd gánovce|staré ihrisko 0 058 01",
+      "address": "Staré ihrisko 0 058 01",
+      "city": "Gánovce",
+      "approximate": false,
+      "name": "RD Gánovce",
+      "dcPowers": [],
+      "lon": 20.3301,
+      "operator": "Phillip a.s.",
+      "lat": 49.02837
+    },
+    {
+      "acPowers": [
+        11
+      ],
+      "siteKey": "phillip a.s.|mlynica|krásne sady|mlynica 1097 059 91",
+      "address": "Mlynica 1097 059 91",
+      "city": "Mlynica",
+      "approximate": false,
+      "name": "Krásne Sady",
+      "dcPowers": [],
+      "lon": 20.28324,
+      "operator": "Phillip a.s.",
+      "lat": 49.11544
+    },
+    {
+      "acPowers": [],
+      "siteKey": "seak, s. r. o.|čierna nad tisou|hypercharger terra hp350|železničná",
+      "address": "Železničná",
+      "city": "Čierna nad Tisou",
+      "approximate": false,
+      "name": "HYPERCHARGER Terra HP350",
+      "dcPowers": [
+        150
+      ],
+      "lon": 22.0219,
+      "operator": "SEAK, s. r. o.",
+      "lat": 48.4145
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "seak, s. r. o.|nové zámky|spp ac 2x22 kw|gúgska",
+      "address": "Gúgska",
+      "city": "Nové Zámky",
+      "approximate": false,
+      "name": "SPP AC 2x22 kW",
+      "dcPowers": [],
+      "lon": 18.13803,
+      "operator": "SEAK, s. r. o.",
+      "lat": 47.980869999999996
+    },
+    {
+      "acPowers": [],
+      "siteKey": "zse drive|bošany|zse pe biedronka bošany|československej armády 700",
+      "address": "Československej armády 700",
+      "city": "Bošany",
+      "approximate": false,
+      "name": "ZSE PE Biedronka Bošany Ultra",
+      "dcPowers": [
+        200
+      ],
+      "lon": 18.25593,
+      "operator": "ZSE Drive",
+      "lat": 48.583
+    },
+    {
+      "acPowers": [],
+      "siteKey": "zse drive|chocholná - velčice|zse drivex tn slovnaft chocholná smer brno|chocholná 989",
+      "address": "Chocholná 989",
+      "city": "Chocholná - Velčice",
+      "approximate": false,
+      "name": "ZSE DriveX TN Slovnaft Chocholná smer Brno Ultra 2",
+      "dcPowers": [
+        300
+      ],
+      "lon": 17.95634,
+      "operator": "ZSE Drive",
+      "lat": 48.87031
+    },
+    {
+      "acPowers": [],
+      "siteKey": "zse drive|chocholná - velčice|zse drivex tn slovnaft chocholná smer tn|chocholná 761",
+      "address": "Chocholná 761",
+      "city": "Chocholná - Velčice",
+      "approximate": false,
+      "name": "ZSE DriveX TN Slovnaft Chocholná smer TN Ultra 2",
+      "dcPowers": [
+        200
+      ],
+      "lon": 17.95461,
+      "operator": "ZSE Drive",
+      "lat": 48.8694
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "zse drive|kostolné kračany|zse ds biedronka kostolne kracany|kostolné kračany 92",
+      "address": "Kostolné Kračany 92",
+      "city": "Kostolné Kračany",
+      "approximate": false,
+      "name": "ZSE DS Biedronka Kostolne Kracany AC WB 1",
+      "dcPowers": [],
+      "lon": 17.57968,
+      "operator": "ZSE Drive",
+      "lat": 47.98482
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "zse drive|močenok|zse sa biedronka mocenok|biskupa klucha",
+      "address": "Biskupa Klucha",
+      "city": "Močenok",
+      "approximate": false,
+      "name": "ZSE SA Biedronka Mocenok AC WB 1",
+      "dcPowers": [],
+      "lon": 17.92072,
+      "operator": "ZSE Drive",
+      "lat": 48.23434
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "zse drive|nitra|zse nr rezident parkovisko jaguar mhinv|dolné hony, 949 01 nitra",
+      "address": "Dolné hony, 949 01 Nitra",
+      "city": "Nitra",
+      "approximate": false,
+      "name": "ZSE NR Rezident Parkovisko Jaguar MHINV AC CL 1",
+      "dcPowers": [],
+      "lon": 18.049200000000003,
+      "operator": "ZSE Drive",
+      "lat": 48.34591
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "zse drive|nitra|zse nr rezident parkovisko jaguar mhinv|horné lúky 4540/1",
+      "address": "Horné lúky 4540/1",
+      "city": "Nitra",
+      "approximate": false,
+      "name": "ZSE NR Rezident Parkovisko Jaguar MHINV AC CL 3",
+      "dcPowers": [],
+      "lon": 18.049200000000003,
+      "operator": "ZSE Drive",
+      "lat": 48.34585
+    },
+    {
+      "acPowers": [],
+      "siteKey": "zse drive|senica|zse se vaillant|johanna vaillanta 2858/26",
+      "address": "Johanna Vaillanta 2858/26",
+      "city": "Senica",
+      "approximate": false,
+      "name": "ZSE SE Vaillant Ultra",
+      "dcPowers": [
+        150
+      ],
+      "lon": 17.35686,
+      "operator": "ZSE Drive",
+      "lat": 48.66277
+    },
+    {
+      "acPowers": [],
+      "siteKey": "zse drive|trenčianska turná|zse tn slovnaft turná|trenčianska turná 973",
+      "address": "Trenčianska Turná 973",
+      "city": "Trenčianska Turná",
+      "approximate": false,
+      "name": "ZSE TN Slovnaft Turná Ultra 2",
+      "dcPowers": [
+        400
+      ],
+      "lon": 18.03322,
+      "operator": "ZSE Drive",
+      "lat": 48.84495
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "perun electromobility s.r.o.|čičava|eperun čičava|čičava 41, 093 01 čičava, slovensko",
+      "address": "Čičava 41, 093 01 Čičava, Slovensko",
+      "city": "Čičava",
+      "approximate": false,
+      "name": "ePerun Čičava",
+      "dcPowers": [],
+      "lon": 21.66814,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 48.92419
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "perun electromobility s.r.o.|drahňov|eperun drahňov|drahňov 8, 076 74 drahňov, slovensko",
+      "address": "Drahňov 8, 076 74 Drahňov, Slovensko",
+      "city": "Drahňov",
+      "approximate": false,
+      "name": "ePerun Drahňov",
+      "dcPowers": [],
+      "lon": 21.96891,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 48.58987
+    },
+    {
+      "acPowers": [
+        11
+      ],
+      "siteKey": "perun electromobility s.r.o.|pavlovce nad uhom-ťahyňa|eperun kasigarda|ťahyňská 914/38, 072 14 pavlovce nad uhom-ťahyňa, slovensko",
+      "address": "Ťahyňská 914/38, 072 14 Pavlovce nad Uhom-Ťahyňa, Slovensko",
+      "city": "Pavlovce nad Uhom-Ťahyňa",
+      "approximate": false,
+      "name": "ePerun Kasigarda",
+      "dcPowers": [],
+      "lon": 22.06153,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 48.59806
+    },
+    {
+      "acPowers": [
+        11
+      ],
+      "siteKey": "perun electromobility s.r.o.|kružlová|eperun kružlová|kružlová 8, 090 02 kružlová, slovensko",
+      "address": "Kružlová 8, 090 02 Kružlová, Slovensko",
+      "city": "Kružlová",
+      "approximate": false,
+      "name": "ePerun Kružlová",
+      "dcPowers": [],
+      "lon": 21.58351,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 49.36343
+    },
+    {
+      "acPowers": [
+        11
+      ],
+      "siteKey": "perun electromobility s.r.o.|mlynčeky|eperun mlynčeky|mlynčeky 299, 059 76 mlynčeky, slovensko",
+      "address": "Mlynčeky 299, 059 76 Mlynčeky, Slovensko",
+      "city": "Mlynčeky",
+      "approximate": false,
+      "name": "ePerun Mlynčeky",
+      "dcPowers": [],
+      "lon": 20.3854,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 49.16608
+    },
+    {
+      "acPowers": [
+        11
+      ],
+      "siteKey": "perun electromobility s.r.o.|nová kelča|eperun nová kelča|nová kelča 72, 094 04 nová kelča, slovensko",
+      "address": "Nová Kelča 72, 094 04 Nová Kelča, Slovensko",
+      "city": "Nová Kelča",
+      "approximate": false,
+      "name": "ePerun Nová Kelča",
+      "dcPowers": [],
+      "lon": 21.6955,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 49.06098
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "perun electromobility s.r.o.|pavlovce nad uhom|eperun pavlovce nad uhom|hlavná 34/25, 072 14 pavlovce nad uhom, slovensko",
+      "address": "Hlavná 34/25, 072 14 Pavlovce nad Uhom, Slovensko",
+      "city": "Pavlovce nad Uhom",
+      "approximate": false,
+      "name": "ePerun Pavlovce nad Uhom",
+      "dcPowers": [],
+      "lon": 22.06552,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 48.61611
+    },
+    {
+      "acPowers": [
+        11
+      ],
+      "siteKey": "perun electromobility s.r.o.|pichne|eperun pichne|pichne 27, 069 01 pichne, slovensko",
+      "address": "Pichne 27, 069 01 Pichne, Slovensko",
+      "city": "Pichne",
+      "approximate": false,
+      "name": "ePerun Pichne",
+      "dcPowers": [],
+      "lon": 22.12247,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 49.03543
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "perun electromobility s.r.o.|poráč|eperun poráč|poráč 110, 053 23 poráč, slovensko",
+      "address": "Poráč 110, 053 23 Poráč, Slovensko",
+      "city": "Poráč",
+      "approximate": false,
+      "name": "ePerun Poráč",
+      "dcPowers": [],
+      "lon": 20.72774,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 48.88484
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "perun electromobility s.r.o.|ptrukša|eperun ptrukša|ptrukša 170, 076 77 ptrukša, slovensko",
+      "address": "Ptrukša 170, 076 77 Ptrukša, Slovensko",
+      "city": "Ptrukša",
+      "approximate": false,
+      "name": "ePerun Ptrukša",
+      "dcPowers": [],
+      "lon": 22.13887,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 48.48755
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "perun electromobility s.r.o.|rešica|eperun rešica|rešica 118, 044 73 rešica, slovensko",
+      "address": "Rešica 118, 044 73 Rešica, Slovensko",
+      "city": "Rešica",
+      "approximate": false,
+      "name": "ePerun Rešica",
+      "dcPowers": [],
+      "lon": 21.04254,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 48.54472
+    },
+    {
+      "acPowers": [
+        11,
+        22
+      ],
+      "siteKey": "perun electromobility s.r.o.|roztoky|eperun roztoky|roztoky 45, 090 11 roztoky, slovensko",
+      "address": "Roztoky 45, 090 11 Roztoky, Slovensko",
+      "city": "Roztoky",
+      "approximate": false,
+      "name": "ePerun Roztoky",
+      "dcPowers": [],
+      "lon": 21.49349,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 49.38768
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "perun electromobility s.r.o.|soboš|eperun soboš|soboš 12, 090 42 soboš, slovensko",
+      "address": "Soboš 12, 090 42 Soboš, Slovensko",
+      "city": "Soboš",
+      "approximate": false,
+      "name": "ePerun Soboš",
+      "dcPowers": [],
+      "lon": 21.55509,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 49.14619
+    },
+    {
+      "acPowers": [
+        11
+      ],
+      "siteKey": "perun electromobility s.r.o.|suché|eperun suché|suché 26, 071 01 suché, slovensko",
+      "address": "Suché 26, 071 01 Suché, Slovensko",
+      "city": "Suché",
+      "approximate": false,
+      "name": "ePerun Suché",
+      "dcPowers": [],
+      "lon": 21.83477,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 48.76497
+    },
+    {
+      "acPowers": [
+        22
+      ],
+      "siteKey": "perun electromobility s.r.o.|vyšná olšava|eperun vyšná olšava|vyšná olšava 124, 090 32 vyšná olšava, slovensko",
+      "address": "Vyšná Olšava 124, 090 32 Vyšná Olšava, Slovensko",
+      "city": "Vyšná Olšava",
+      "approximate": false,
+      "name": "ePerun Vyšná Olšava",
+      "dcPowers": [],
+      "lon": 21.60758,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 49.15678
+    },
+    {
+      "acPowers": [
+        11
+      ],
+      "siteKey": "perun electromobility s.r.o.|vyšné remety|eperun vyšné remety|vyšné remety 30, 072 41 vyšné remety, slovensko",
+      "address": "Vyšné Remety 30, 072 41 Vyšné Remety, Slovensko",
+      "city": "Vyšné Remety",
+      "approximate": false,
+      "name": "ePerun Vyšné Remety",
+      "dcPowers": [],
+      "lon": 22.16726,
+      "operator": "Perun Electromobility s.r.o.",
+      "lat": 48.82608
+    }
+  ],
+  "ambiguousMemberships": [
+    {
+      "placeId": "osm:node/3891782147:shopping",
+      "centerIds": [
+        "osm:way/31966420",
+        "osm:way/461974911"
+      ]
+    },
+    {
+      "placeId": "osm:node/5664706760:wc",
+      "centerIds": [
+        "osm:way/31966420",
+        "osm:way/461974911"
+      ]
+    },
+    {
+      "placeId": "osm:node/5664706761:shopping",
+      "centerIds": [
+        "osm:way/31966420",
+        "osm:way/461974911"
+      ]
+    },
+    {
+      "placeId": "osm:node/9131102594:shopping",
+      "centerIds": [
+        "osm:way/31966420",
+        "osm:way/461974911"
+      ]
+    },
+    {
+      "placeId": "osm:node/9791387254:shopping",
+      "centerIds": [
+        "osm:way/31966420",
+        "osm:way/461974911"
+      ]
+    },
+    {
+      "placeId": "osm:node/10780495994:shopping",
+      "centerIds": [
+        "osm:way/31966420",
+        "osm:way/461974911"
+      ]
+    },
+    {
+      "placeId": "osm:node/11410684372:shopping",
+      "centerIds": [
+        "osm:way/31966420",
+        "osm:way/461974911"
+      ]
+    },
+    {
+      "placeId": "osm:node/11410684373:shopping",
+      "centerIds": [
+        "osm:way/31966420",
+        "osm:way/461974911"
+      ]
+    },
+    {
+      "placeId": "osm:node/11410684375:shopping",
+      "centerIds": [
+        "osm:way/31966420",
+        "osm:way/461974911"
+      ]
+    },
+    {
+      "placeId": "osm:node/13505916390:shopping",
+      "centerIds": [
+        "osm:way/1471873409",
+        "osm:node/14364886303"
+      ]
+    },
+    {
+      "placeId": "osm:node/13505916391:shopping",
+      "centerIds": [
+        "osm:way/1471873409",
+        "osm:node/14364886303"
+      ]
+    },
+    {
+      "placeId": "osm:node/13505916392:shopping",
+      "centerIds": [
+        "osm:way/1471873409",
+        "osm:node/14364886303"
+      ]
+    },
+    {
+      "placeId": "osm:node/13505916393:shopping",
+      "centerIds": [
+        "osm:way/1471873409",
+        "osm:node/14364886303"
+      ]
+    },
+    {
+      "placeId": "osm:node/13505916394:shopping",
+      "centerIds": [
+        "osm:way/1471873409",
+        "osm:node/14364886303"
+      ]
+    },
+    {
+      "placeId": "osm:way/285000023:shopping",
+      "centerIds": [
+        "osm:way/31966420",
+        "osm:way/461974911"
+      ]
+    },
+    {
+      "placeId": "overture:c053fed1-a0e4-44c7-82ad-132faf4c9172",
+      "centerIds": [
+        "osm:way/31966420",
+        "osm:way/461974911"
+      ]
+    },
+    {
+      "placeId": "overture:41c28bc6-5aef-4492-a576-afe40eb541d9",
+      "centerIds": [
+        "osm:way/31966420",
+        "osm:way/461974911"
+      ]
+    },
+    {
+      "placeId": "overture:5c98316d-d39c-443f-ad79-e9f34604b353",
+      "centerIds": [
+        "osm:way/31966420",
+        "osm:way/461974911"
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "name": "OpenStreetMap",
+      "sourceKind": "geofabrik_pbf",
+      "url": "https://download.geofabrik.de/europe/slovakia-latest.osm.pbf",
+      "retrievedAt": "2026-12-08T15:25:40Z",
+      "sourceObservedAt": "2026-12-07T21:21:35Z",
+      "rawSourceSha256": "77c095c26dc57a7e0413132141364c8e801164f7a64bdef1240b9f06d7531c2c",
+      "publishedMd5": "54f776f5e1914f0ef6e9d4d43d462b9b",
+      "downloadBytes": 350083388,
+      "sha256": "c4748416b7b97e040108dcb44e74135e1df827ade04bac225ea6cf49987c73da",
+      "query": "Offline full-country extraction by explicit OSM tags and complete mall geometries",
+      "method": "Public Geofabrik Slovakia OSM PBF; pyosmium offline filtering by explicit tags",
+      "invalidGeometryCount": 0
+    },
+    {
+      "name": "Overture Places",
+      "retrievedAt": "2026-12-08T15:25:48Z",
+      "release": "2026-11-18.0",
+      "sha256": "77046f5ff474c33ff716c2e9bf88cce96b5783709c526f1c372a20ba35a0432c",
+      "method": "overturemaps download --bbox=16.8,47.7,22.6,49.7 --type=place; latest STAC release"
+    },
+    {
+      "name": "OpenStreetMap mall geometry",
+      "sourceKind": "geofabrik_pbf",
+      "url": "https://download.geofabrik.de/europe/slovakia-latest.osm.pbf",
+      "retrievedAt": "2026-12-08T15:25:40Z",
+      "sourceObservedAt": "2026-12-07T21:21:35Z",
+      "rawSourceSha256": "77c095c26dc57a7e0413132141364c8e801164f7a64bdef1240b9f06d7531c2c",
+      "publishedMd5": "54f776f5e1914f0ef6e9d4d43d462b9b",
+      "downloadBytes": 350083388,
+      "sha256": "bb5df64e138baba47d6548ba14fe65148eb07d4e84270178ff8b3fb8fe083cc2",
+      "query": "Offline full-country extraction by explicit OSM tags and complete mall geometries",
+      "method": "Public Geofabrik Slovakia OSM PBF; pyosmium offline filtering by explicit tags",
+      "invalidGeometryCount": 0
+    }
+  ]
+}

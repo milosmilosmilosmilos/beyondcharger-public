@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "minAppVersionCode": 7,
+  "version": "2026-12-08T15:26:06Z",
+  "generatedAt": "2026-12-08T15:26:06Z",
+  "sha256": "569db686b7d6ad222348eaf1550e1944d43901af7551e03c74243c8f5910073f",
+  "uncompressedBytes": 12785284,
+  "places": 21753,
+  "asset": "amenities.json.gz",
+  "coverage": {
+    "catalogSites": 1125,
+    "searchedSites": 1125,
+    "sitesWithRecords": 1076,
+    "sitesWithoutRecords": 49,
+    "categories": [
+      "coffee",
+      "food",
+      "gym",
+      "hotel",
+      "playground",
+      "shopping",
+      "wc"
+    ],
+    "meaning": "Preh\u013eadan\u00e9 \u00faspe\u0161n\u00e9 sn\u00edmky zdrojov pre v\u0161etky lokality registra; ch\u00fdbaj\u00faci z\u00e1znam nie je d\u00f4kaz nepr\u00edtomnosti slu\u017eby.",
+    "sitesByCategory": {
+      "150": {
+        "coffee": 415,
+        "food": 661,
+        "gym": 165,
+        "hotel": 152,
+        "playground": 360,
+        "shopping": 876,
+        "wc": 291
+      },
+      "300": {
+        "coffee": 645,
+        "food": 869,
+        "gym": 384,
+        "hotel": 319,
+        "playground": 645,
+        "shopping": 971,
+        "wc": 466
+      }
+    },
+    "mallsNearChargers": 269,
+    "mallsWithFootprints": 200,
+    "mallGeometryReview": 69,
+    "inheritedRecords": 4628,
+    "ambiguousMemberships": 18
+  }
+}
